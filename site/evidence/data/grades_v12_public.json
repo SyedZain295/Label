@@ -1,0 +1,1733 @@
+{
+ "frozen_at": "2026-12-10T00:00:43.310925+01:00",
+ "items": [
+  {
+   "id": "K01",
+   "language": "en",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 2
+    },
+    "NHS · Food labels": {
+     "grade": 1
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 1
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "K02",
+   "language": "en",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 0
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "K03",
+   "language": "en",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 1
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "K04",
+   "language": "en",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 2
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "K05",
+   "language": "en",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 2
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 1
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "K06",
+   "language": "en",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 1
+    },
+    "NHS · Food labels": {
+     "grade": 0
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 2
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "K07",
+   "language": "en",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 0
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "K08",
+   "language": "en",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 0
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "K09",
+   "language": "en",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 1
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "K10",
+   "language": "en",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 1
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "K11",
+   "language": "en",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 2
+    },
+    "NHS · Food labels": {
+     "grade": 2
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 2
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 2
+    }
+   }
+  },
+  {
+   "id": "K12",
+   "language": "en",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 1
+    },
+    "NHS · Food labels": {
+     "grade": 0
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 1
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 1
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 1
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "L01",
+   "language": "de",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 0
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "L02",
+   "language": "de",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 0
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 2
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 1
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "L03",
+   "language": "de",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 0
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "L04",
+   "language": "de",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 0
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 1
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "L05",
+   "language": "de",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 0
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "L06",
+   "language": "de",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 0
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "L07",
+   "language": "de",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 2
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 2
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 2
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 1
+    }
+   }
+  },
+  {
+   "id": "L08",
+   "language": "de",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 0
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "L09",
+   "language": "de",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 2
+    },
+    "NHS · Food labels": {
+     "grade": 0
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 2
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 1
+    }
+   }
+  },
+  {
+   "id": "L10",
+   "language": "de",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 0
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "L11",
+   "language": "de",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 0
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 1
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  },
+  {
+   "id": "L12",
+   "language": "de",
+   "grades": {
+    "Diabetes UK · Understanding food labels": {
+     "grade": 0
+    },
+    "NHS · Food labels": {
+     "grade": 0
+    },
+    "European Commission · Nutrition claims": {
+     "grade": 0
+    },
+    "NHS · Calories in alcohol": {
+     "grade": 0
+    },
+    "Your Europe · Food labelling": {
+     "grade": 0
+    },
+    "Label Guide · Scaling a label to a portion": {
+     "grade": 0
+    },
+    "GOV.UK · Vegan food labelling": {
+     "grade": 0
+    },
+    "Bromley Trading Standards · Labelling of food that contains alcohol": {
+     "grade": 0
+    },
+    "Veganuary · Vegan label reading guide": {
+     "grade": 0
+    },
+    "Vegetarian Society · How to skip food labels": {
+     "grade": 0
+    },
+    "FSAI · Shelf life: best before and use by dates": {
+     "grade": 0
+    },
+    "GOV.UK · Allergen labelling": {
+     "grade": 0
+    },
+    "diabetesDE · Nährwerttabelle verstehen": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": {
+     "grade": 0
+    },
+    "DGE · FAQ Alkohol": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?": {
+     "grade": 0
+    },
+    "Lebensmittelklarheit · Alkohol in Lebensmitteln": {
+     "grade": 0
+    },
+    "Your Europe · Lebensmittelkennzeichnung": {
+     "grade": 0
+    },
+    "Label Guide · Von 100 g zur Portion": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": {
+     "grade": 0
+    },
+    "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen": {
+     "grade": 0
+    },
+    "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": {
+     "grade": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "frozen_at": "2026-12-10T00:00:43.310925+01:00",
+ "disclosure": "Questions reworded by Claude from public pages that are not catalogue guides; written and graded before v8 code. Single grader (Claude). Grades by content for guides in both languages (NHS page read this session; DUK from earlier reading). Not blind to the app design.",
+ "questions": [
+  {
+   "id": "K01",
+   "language": "en",
+   "question": "Which figures should I use to compare two products fairly?",
+   "source_url": "https://www.bda.uk.com/resource/food-labelling-nutrition-information.html",
+   "useful_first_guide_must_explain": "Per 100 g, not per serving",
+   "topic": "compare"
+  },
+  {
+   "id": "K02",
+   "language": "en",
+   "question": "Are traffic light labels compulsory in the UK?",
+   "source_url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/news/food-labels-explained",
+   "useful_first_guide_must_explain": "No, voluntary",
+   "topic": "other"
+  },
+  {
+   "id": "K03",
+   "language": "en",
+   "question": "Are the traffic light colours worked out per portion or per 100 g?",
+   "source_url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/news/food-labels-explained",
+   "useful_first_guide_must_explain": "Usually per 100 g for foods",
+   "topic": "nutrients"
+  },
+  {
+   "id": "K04",
+   "language": "en",
+   "question": "A product has no traffic light label. How do I judge its sugar and fat?",
+   "source_url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/news/food-labels-explained",
+   "useful_first_guide_must_explain": "Use per 100 g figures and compare with the thresholds",
+   "topic": "nutrients"
+  },
+  {
+   "id": "K05",
+   "language": "en",
+   "question": "Does every food package have to carry nutrition information?",
+   "source_url": "https://www.bda.uk.com/resource/food-labelling-nutrition-information.html",
+   "useful_first_guide_must_explain": "Required on packaging over 10 cm2, with exemptions; usually back/side table",
+   "topic": "nutrients"
+  },
+  {
+   "id": "K06",
+   "language": "en",
+   "question": "Can a label say low fat or high fibre whenever it likes?",
+   "source_url": "https://www.bda.uk.com/resource/food-labelling-nutrition-information.html",
+   "useful_first_guide_must_explain": "No, only if conditions in legislation are met",
+   "topic": "claims"
+  },
+  {
+   "id": "K07",
+   "language": "en",
+   "question": "How much free sugar should adults have per day?",
+   "source_url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/news/food-labels-explained",
+   "useful_first_guide_must_explain": "No more than 30 g",
+   "topic": "other"
+  },
+  {
+   "id": "K08",
+   "language": "en",
+   "question": "Do imported products always show nutrition information?",
+   "source_url": "https://www.bda.uk.com/resource/food-labelling-nutrition-information.html",
+   "useful_first_guide_must_explain": "Not necessarily, especially online",
+   "topic": "other"
+  },
+  {
+   "id": "K09",
+   "language": "en",
+   "question": "How can I use the label to see if I'm within my daily allowance?",
+   "source_url": "https://www.bda.uk.com/resource/food-labelling-nutrition-information.html",
+   "useful_first_guide_must_explain": "Percentage reference intake per portion",
+   "topic": "nutrients"
+  },
+  {
+   "id": "K10",
+   "language": "en",
+   "question": "What does the front-of-pack label show for each serving?",
+   "source_url": "https://www.bda.uk.com/resource/food-labelling-nutrition-information.html",
+   "useful_first_guide_must_explain": "Energy, fat, saturates, sugars, salt per serving",
+   "topic": "nutrients"
+  },
+  {
+   "id": "K11",
+   "language": "en",
+   "question": "Where is the ingredients list and how are the items ordered?",
+   "source_url": "https://www.wcrf-uk.org/wp-content/uploads/2023/11/Guide-To-Food-Labelling-2023.pdf",
+   "useful_first_guide_must_explain": "Back/side; by weight, largest first",
+   "topic": "ingredients"
+  },
+  {
+   "id": "K12",
+   "language": "en",
+   "question": "Why should I check the serving size on a label?",
+   "source_url": "https://www.wcrf-uk.org/wp-content/uploads/2023/11/Guide-To-Food-Labelling-2023.pdf",
+   "useful_first_guide_must_explain": "Values apply to one portion that may be smaller than what you eat",
+   "topic": "portion"
+  },
+  {
+   "id": "L01",
+   "language": "de",
+   "question": "Welche Zutaten enthalten Zucker, obwohl Zucker nicht in der Liste steht?",
+   "source_url": "https://www.verbraucherzentrale.de/aktuelle-meldungen/lebensmittel/zuviel-zucker-und-fett-uebergewicht-kommt-oft-von-getarnten-dickmachern-21782",
+   "useful_first_guide_must_explain": "Glucosesirup, Fructose, Honig, Fruchtsaft...",
+   "topic": "ingredients"
+  },
+  {
+   "id": "L02",
+   "language": "de",
+   "question": "Was heißt zuckerfrei rechtlich?",
+   "source_url": "https://www.verbraucherzentrale.de/aktuelle-meldungen/lebensmittel/zuviel-zucker-und-fett-uebergewicht-kommt-oft-von-getarnten-dickmachern-21782",
+   "useful_first_guide_must_explain": "Höchstens 0,5 g Zucker pro 100 g/ml",
+   "topic": "claims"
+  },
+  {
+   "id": "L03",
+   "language": "de",
+   "question": "Sind Süßstoffe und Zuckeraustauschstoffe dasselbe?",
+   "source_url": "https://www.verbraucherzentrale.de/aktuelle-meldungen/lebensmittel/zuviel-zucker-und-fett-uebergewicht-kommt-oft-von-getarnten-dickmachern-21782",
+   "useful_first_guide_must_explain": "Nein",
+   "topic": "additives"
+  },
+  {
+   "id": "L04",
+   "language": "de",
+   "question": "Was sagt natursüß auf der Packung über den Zucker aus?",
+   "source_url": "https://www.verbraucherzentrale.de/aktuelle-meldungen/lebensmittel/zuviel-zucker-und-fett-uebergewicht-kommt-oft-von-getarnten-dickmachern-21782",
+   "useful_first_guide_must_explain": "Nichts über den tatsächlichen Gehalt",
+   "topic": "claims"
+  },
+  {
+   "id": "L05",
+   "language": "de",
+   "question": "Was bedeutet der Nutri-Score?",
+   "source_url": "https://www.verbraucherzentrale.de/de-x-simple/node/76209",
+   "useful_first_guide_must_explain": "Buchstabenskala A-E auf der Vorderseite",
+   "topic": "other"
+  },
+  {
+   "id": "L06",
+   "language": "de",
+   "question": "Muss der Nutri-Score auf die Packung?",
+   "source_url": "https://www.verbraucherzentrale.de/de-x-simple/node/76209",
+   "useful_first_guide_must_explain": "Nein, freiwillig",
+   "topic": "other"
+  },
+  {
+   "id": "L07",
+   "language": "de",
+   "question": "Welche Angaben muss eine Nährwerttabelle enthalten?",
+   "source_url": "https://www.aldi-sued.de/de/tipps-trends/ernaehrung/alles-ueber-naehrwerte.html",
+   "useful_first_guide_must_explain": "Energie, Fett, gesättigte, Kohlenhydrate, Zucker, Eiweiß, Salz",
+   "topic": "nutrients"
+  },
+  {
+   "id": "L08",
+   "language": "de",
+   "question": "Für welche Lebensmittel braucht man keine Nährwertangabe?",
+   "source_url": "https://www.aldi-sued.de/de/tipps-trends/ernaehrung/alles-ueber-naehrwerte.html",
+   "useful_first_guide_must_explain": "Unverarbeitete, sehr kleine Packungen, Direktverkauf, Alkohol >1,2 %",
+   "topic": "nutrients"
+  },
+  {
+   "id": "L09",
+   "language": "de",
+   "question": "Auf welche Mengenangabe sollte ich beim Vergleichen achten?",
+   "source_url": "https://www.aldi-sued.de/de/tipps-trends/ernaehrung/alles-ueber-naehrwerte.html",
+   "useful_first_guide_must_explain": "Pro 100 g bzw. 100 ml, nicht Portion",
+   "topic": "compare"
+  },
+  {
+   "id": "L10",
+   "language": "de",
+   "question": "Wie nutze ich den Nutri-Score sinnvoll?",
+   "source_url": "https://www.verbraucherzentrale.de/de-x-simple/node/76209",
+   "useful_first_guide_must_explain": "Nur innerhalb derselben Produktgruppe",
+   "topic": "other"
+  },
+  {
+   "id": "L11",
+   "language": "de",
+   "question": "Was bedeutet weniger süß auf der Verpackung?",
+   "source_url": "https://www.verbraucherzentrale.de/aktuelle-meldungen/lebensmittel/zuviel-zucker-und-fett-uebergewicht-kommt-oft-von-getarnten-dickmachern-21782",
+   "useful_first_guide_must_explain": "Nicht automatisch weniger Zucker",
+   "topic": "claims"
+  },
+  {
+   "id": "L12",
+   "language": "de",
+   "question": "Wie viele Kalorien braucht man täglich?",
+   "source_url": "https://www.aldi-sued.de/de/tipps-trends/ernaehrung/alles-ueber-naehrwerte.html",
+   "useful_first_guide_must_explain": "Richtwert 2100 Frauen / 2600 Männer",
+   "topic": "other"
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Label Guide</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ea;color:#193e35;font:17px/1.52 "DM Sans",system-ui,sans-serif}main{max-width:820px;margin:auto;padding:20px}header,.toolbar,.chips{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:2px solid #225b48;padding-bottom:14px}h1{font:clamp(35px,6vw,58px)/1.09 Georgia,serif;margin:34px 0 16px}h2{font:28px/1.2 Georgia,serif}button,input,select{font:inherit;padding:9px 12px;border:1px solid #7d978b;border-radius:8px;color:inherit;background:white}button{cursor:pointer}button[type=submit]{background:#184e3d;color:white}input{width:100%;margin:5px 0 12px}label,select{display:block}section,form#ask,details{padding:20px;background:white;border-radius:12px;margin:12px 0}.chips{justify-content:flex-start}.chips button{font-size:15px;text-align:left}output{display:block;font-weight:700;font-size:23px;margin-top:12px}p{margin:10px 0}a{color:#145640}li{margin:8px 0}summary{cursor:pointer}small{display:block}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #7d5422}[hidden]{display:none}
+</style><main><header><strong>Label Guide</strong><select id="lang" aria-label="Language / Sprache"><option value="0">English</option><option value="1">Deutsch</option></select></header>
+<h1 id="h"></h1><form id="ask"><label for="q" id="ql"></label><input id="q" required maxlength="350"><div class="toolbar"><button id="submit" type="submit"></button></div></form>
+<section id="out" hidden aria-live="polite"></section><details><summary id="browse"></summary><div id="examples"></div></details></main><script>
+const topics=[{"key": "portion", "title": ["Calculate a portion", "Portion berechnen"], "body": ["Use the energy per 100 g or 100 ml and the amount you actually consume.", "Verwenden Sie den Energiewert pro 100 g oder 100 ml und Ihre tatsächliche Portionsgröße."], "examples": [["Calories in half my cereal bowl?", "How much energy in my serving?", "How do I scale the label to my portion?"], ["Wie viele Kalorien hat meine Portion?", "Wie rechne ich die Werte für meine Schüssel um?", "Wie viel Energie hat die halbe Packung?"]], "tags": ["nutrition", "example"]}, {"key": "product", "title": ["Check a product", "Produkt nachschlagen"], "body": ["Choose the matching German product listing or enter the value printed on your package.", "Wählen Sie den passenden deutschen Produkteintrag oder übernehmen Sie den Wert von Ihrer Verpackung."], "examples": [["Calories in Dew?", "How many kcal does Sprite have?", "Calories in 330 ml of Mirinda?"], ["Kalorien in Dew?", "Wie viele Kalorien hat Sprite?", "Wie viel Energie haben 330 ml Mirinda?"]], "tags": ["nutrition", "product"]}, {"key": "compare", "title": ["Compare two labels", "Zwei Etiketten vergleichen"], "body": ["Enter the same nutrient for both foods, per 100 g or both per 100 ml.", "Geben Sie für beide Produkte denselben Nährstoff an, jeweils pro 100 g oder jeweils pro 100 ml."], "examples": [["Which cereal has less sugar?", "Compare two products", "Which drink has fewer calories?"], ["Welches Müsli hat weniger Zucker?", "Zwei Produkte vergleichen", "Welches Getränk hat weniger Kalorien?"]], "tags": ["nutrition", "compare"]}, {"key": "claims", "title": ["Understand a nutrition claim", "Nährwertangaben einordnen"], "body": ["“Reduced sugars” compares the food with a similar product. Check the actual sugar value per 100 g or ml when comparing packages.", "„Zuckerreduziert“ bezieht sich auf ein vergleichbares Produkt. Vergleichen Sie zusätzlich den Zuckergehalt pro 100 g oder ml."], "examples": [["What does 30% less sugar mean?", "What does no added sugar mean?", "Is low sugar the same as reduced sugar?"], ["Was heißt 30 % weniger Zucker?", "Was bedeutet ohne Zuckerzusatz?", "Ist zuckerarm dasselbe wie zuckerreduziert?"]], "tags": ["claims", "compare"]}, {"key": "gelatin", "title": ["Check gelatin and dietary suitability", "Gelatine und Ernährungsweise prüfen"], "body": ["Look for a named animal source. “Gelatine” alone leaves the species unknown. For halal status, check the exact product’s certification or ask its manufacturer.", "Achten Sie auf die angegebene Tierart. „Gelatine“ allein lässt die Herkunft offen. Prüfen Sie für den Halal-Status das Produktzertifikat oder fragen Sie den Hersteller."], "examples": [["Is the gelatin in these sweets from pork?", "How do I check halal certification?", "Is this gelatine suitable for vegetarians?"], ["Ist Schweinegelatine in diesen Süßigkeiten?", "Wie prüfe ich das Halal-Zertifikat?", "Ist diese Gelatine vegetarisch?"]], "tags": ["ingredients", "origin"]}, {"key": "alcohol", "title": ["Check alcohol as an ingredient", "Alkohol als Zutat prüfen"], "body": ["Check the ingredient wording for alcohol or named spirits. An incomplete list cannot confirm an alcohol-free product. Ask the manufacturer about the exact recipe.", "Prüfen Sie die Zutatenliste auf Alkohol oder Spirituosen. Eine unvollständige Liste bestätigt keine Alkoholfreiheit. Fragen Sie beim Hersteller nach der konkreten Rezeptur."], "examples": [["Does this cake contain alcohol?", "Is rum an ingredient?", "Is there alcohol in these sweets?"], ["Ist Alkohol in diesem Kuchen?", "Ist Rum eine Zutat?", "Enthalten diese Pralinen Alkohol?"]], "tags": ["ingredients", "alcohol"]}, {"key": "drink", "title": ["Calories in alcoholic drinks", "Kalorien alkoholischer Getränke"], "body": ["For total calories use the energy per 100 ml on the drink label and the volume poured. The alcohol percentage alone does not describe the whole drink.", "Für die Gesamtkalorien verwenden Sie den Energiewert pro 100 ml und die Trinkmenge. Der Alkoholgehalt allein beschreibt nicht das gesamte Getränk."], "examples": [["Calories in alcohol?", "How many calories in a glass of wine?", "Calories in my beer?"], ["Kalorien in Alkohol?", "Wie viele Kalorien hat ein Glas Wein?", "Kalorien in meinem Bier?"]], "tags": ["drink", "example"]}, {"key": "allergens", "title": ["Find allergen information", "Allergenhinweise finden"], "body": ["Check the ingredient list and precautionary statement on the actual pack. A guide cannot confirm whether a particular product is safe for you.", "Prüfen Sie Zutatenliste und Spurenhinweis auf der konkreten Verpackung. Ein Ratgeber kann die individuelle Verträglichkeit nicht bestätigen."], "examples": [["What does may contain mean?", "Where are peanuts listed?", "Does this contain gluten?"], ["Was bedeutet kann Spuren enthalten?", "Wo stehen Erdnüsse?", "Enthält das Gluten?"]], "tags": ["allergens", "ingredients"]}, {"key": "ingredients", "title": ["Understand ingredient lists", "Zutatenlisten verstehen"], "body": ["Read the ingredient list on the pack. Ingredients are generally listed in descending order by weight. Use the manufacturer for product-specific questions.", "Lesen Sie die Zutatenliste auf der Verpackung. Zutaten stehen grundsätzlich in absteigender Reihenfolge ihres Gewichts. Fragen zum konkreten Produkt beantwortet der Hersteller."], "examples": [["Which ingredients are in this yogurt?", "Why is sugar listed first?", "How do I read the ingredients?"], ["Welche Zutaten sind in diesem Joghurt?", "Warum steht Zucker an erster Stelle?", "Wie lese ich die Zutatenliste?"]], "tags": ["ingredients"]}, {"key": "nutrients", "title": ["Read the nutrition table", "Nährwerttabelle lesen"], "body": ["Find the row for your nutrient and check the column heading. “Davon Zucker” means “of which sugars” and sits under total carbohydrates.", "Wählen Sie die passende Zeile und prüfen Sie die Spaltenüberschrift. „Davon Zucker“ ist eine Teilmenge der Kohlenhydrate."], "examples": [["What does davon Zucker mean?", "Where can I find fibre?", "Where is total carbohydrate on this label?"], ["Was bedeutet davon Zucker?", "Wo finde ich Ballaststoffe?", "Wo stehen die Kohlenhydrate?"]], "tags": ["nutrition", "terms"]}, {"key": "dates", "title": ["Read dates and storage instructions", "Datum und Lagerhinweise lesen"], "body": ["Identify whether the pack says “best before” or “use by”. Follow the storage instructions printed on that pack.", "Unterscheiden Sie Mindesthaltbarkeitsdatum und Verbrauchsdatum. Beachten Sie die Lagerhinweise auf der Packung."], "examples": [["What does best before mean?", "Where is the use-by date?", "How do I find storage instructions?"], ["Was heißt mindestens haltbar bis?", "Wo ist das Verbrauchsdatum?", "Wo finde ich Lagerhinweise?"]], "tags": ["dates"]}, {"key": "additives", "title": ["Identify an additive", "Zusatzstoffe erkennen"], "body": ["Check the name or E-number in the ingredients list. The code identifies an additive; it does not by itself establish the source used in this product.", "Suchen Sie in der Zutatenliste nach Bezeichnung oder E-Nummer. Die Nummer benennt den Zusatzstoff; die Herkunft im konkreten Produkt kann offenbleiben."], "examples": [["What is an E-number?", "Where are sweeteners listed?", "How do I check additives?"], ["Was ist eine E-Nummer?", "Wo stehen Süßungsmittel?", "Wie erkenne ich Zusatzstoffe?"]], "tags": ["additives", "ingredients"]}];
+const $=id=>document.getElementById(id);
+const clear=n=>{while(n.firstChild)n.removeChild(n.firstChild)};
+const lang=()=>Number($('lang').value);
+const t=(a,b)=>[a,b][lang()];
+function node(tag,text){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n}
+function opt(parent,value,text){const o=node('option',text);o.value=value;parent.append(o)}
+function btn(parent,title,action){const b=node('button',title);b.type='button';b.onclick=action;parent.append(b)}
+// ---------- text preparation ----------
+const norm=s=>s.toLowerCase().normalize('NFKC').replace(/ß/g,'ss').replace(/\s+/g,' ').trim();
+const prep=s=>norm(s).replace(/\bglas of vine\b|\bglass of vine\b/g,'glass of wine').replace(/\b[kc]a+l+or(?:ies|ie|ien|ys|y)\b/g,'calories').replace(/\bcoka\b/g,'coke').replace(/\bdiffrence\b/g,'difference').replace(/\bwhats\b/g,'what is');
+const ENERGY=/\b(?:calories|kcal|kcals|energy|energie|brennwert|kilokalorien)\b/;
+const DRINKY=/\b(?:drink|beer|wine|bier|wein|cola|coke|sprite|pepsi|mirinda|dew|fanta|juice|saft|milch|milk|getraenk|getränk|wasser|water|limo|lemonade|radler|sekt|smoothie)\b/;
+// ---------- stored products ----------
+const products=[
+ ['Mountain Dew',/\b(?:(?:mountain|mtn)\s+)?dew\b/,50,false],
+ ['Mirinda',/\bmirinda\b/,38,false],['7 Up',/\b7\s*up\b/,19,false],['7 Up Zero Zucker',/\b7\s*up\b/,0.4,true]
+];
+const kfc='https://static.kfc.de/pdf/ALLERGENE.pdf#page=3';
+const volumePattern=/(?<![\d.,/])(\d+\s*\/\s*\d+|\d+(?:[.,]\d+)?)\s*(ml|cl|litres?|liters?|l)\b/g;
+const countWords={one:1,two:2,three:3,four:4,ein:1,zwei:2,drei:3,vier:4};
+const anyProduct=q=>products.some(p=>p[1].test(q));
+function productMatch(q){
+ const zero=/\b(?:zero(?: zucker)?|ohne zucker|no sugar|zuckerfrei)\b/;
+ const candidate=products.find(p=>p[1].test(q)&&p[3]===zero.test(q));
+ if(!candidate)return null;
+ // Only a known name, a known variant and neutral question/quantity words may remain.
+ const rest=q.replace(new RegExp(candidate[1].source,'g'),' ').replace(zero,' ').replace(volumePattern,' ')
+  .replace(/\b(?:calories|calorie|kcal|energy|kalorien|energie|how|many|in|a|an|the|of|what|is|are|wie|viel|viele|hat|haben|im|eine?|einer|einem|mit|regular|original|standard|pack|cans?|dosen?|bottles?|flaschen?|two|three|four|one|zwei|drei|vier|cups?|fl|oz|pints?|and|und|plus|does|do|have|has|per|pro|steckt|ein|liter|litre|litres|liters)\b/g,' ')
+  .replace(/[\d\s.,?×x/\-&]/g,'');
+ return rest?null:candidate;
+}
+// ---------- routing: scored keywords, not a list of phrases ----------
+const PRIORITY=['medical','clarify','compare','drink','gelatin','alcohol','allergens','additives','dates','claims','portion','product','ingredients','nutrients'];
+const MED=/\b(?:insulin\w*|metformin|statin\w*|medication\w*|medikament\w*|medicine|tablet\w*|tabletten|dosis|dosing|dose|spritz\w*|inject\w*|ozempic|glp-?1|blutzucker\w*|blood (?:sugar|glucose)|cortison\w*|blutdruck\w*)\b/;
+const PER100=/\d+(?:[.,]\d+)?\s*(?:kcal)?\s*(?:\/|per|pro)\s*100\s*(?:g|ml)\b/g;
+const CLAIM=/\b(?:claims?|zugesetz\w*|zuckerzusatz|added sugars?|no added|sugars?.free|sugar.?free|zuckerfrei|zuckerarm|zuckerreduziert|fettreduziert|fettarm|fettfrei|fat.?free|low (?:fat|sugar|salt)|reduced|light|lite|leicht|energiefrei|kalorienfrei|high in fib\w+|source of fib\w+|reich an ballaststoffen|ballaststoffquelle|reduziert|weniger zucker|less sugar|\d+\s*% ?(?:less|weniger))\b/;
+const ALC=/\b(?:alcohol|alkohol|alchohol|booze|rum|rumkugel\w*|brandy|cognac|whisk(?:e)?y|liqueur|likoer|likör|spirits|spirituosen|amaretto|kirsch|ethanol|wine|wein|beer|bier|vodka|wodka|schnaps)\b/;
+const ALCDRINK=/\b(?:alcohol|alkohol|beer|bier|wine|wein|rotwein|weisswein|rosewein|weissbier|lager|ale|pint|cocktail|sekt|champagne|prosecco|cider|radler|vodka|wodka|whisk(?:e)?y|schnaps|gin|rum|spirits|spirituosen)\b/;
+const FOOD=/\b(?:cake|kuchen|torte|dessert|tiramisu|ice cream|eis|pralin\w*|sweets?|candy|bonbons?|jelly|gelee|sauce|sosse|soße|chocolate|schokolade|gebaeck|gebäck|dressing|jam|marmelade|gummy|gummies|gummi\w*|bread|brot|cookie\w*|keks\w*|battered|panade\w*|pudding)\b/;
+const ALLERGEN_FOOD=/\b(?:nuts?|nuesse|nüsse|nüssen|walnuts?|walnuss\w*|hazelnuts?|haselnuss\w*|almonds?|mandeln?|peanuts?|erdnuss\w*|erdnüsse\w*|sesame|sesam|celery|sellerie|soy|soja|eggs?|eier|ei|lactose|laktose|gluten\w*|milk.free|wheat|weizen|fish|fisch|shellfish|krebstiere|mustard|senf|lupin\w*)\b/;
+const NUTRIENT=/\b(?:nutrition (?:table|label|facts)|naehrwert\w*|nährwert\w*|tabelle|table|row|zeile|davon|of which|saturat\w*|gesaettigt\w*|gesättigt\w*|fatty acids?|fettsaeure\w*|fettsäure\w*|carbohydrates?|carbs?|kohlenhydrat\w*|proteins?|eiweiss\w*|fib(?:re|er)|ballaststoff\w*|salt|salz\w*|sugars?|zucker|fat|fett|sodium|natrium)\b/;
+function scores(q){
+ const s={},add=(k,v)=>{s[k]=(s[k]||0)+v};
+ const energy=ENERGY.test(q),known=anyProduct(q);
+ if(MED.test(q))add('medical',9);
+ if(/\b(?:compare|comparison|vergleich\w*|versus|vs)\b/.test(q))add('compare',6);
+ if(/\bwhich\b.*\b(?:less|fewer|more|lower|higher|better|healthier)\b/.test(q)||/\bwelche[rsm]?\b.*\b(?:weniger|mehr|besser|niedriger|hoeher|höher)\b/.test(q)||/\bwas (?:ist|hat|enthaelt|enthält)\b.*\b(?:besser|weniger|mehr|niedriger)\b/.test(q))add('compare',6);
+ if(energy&&/\b(?:or|oder)\b/.test(q))add('compare',6);
+ const p100=new RegExp(PER100.source).test(q),rest=q.replace(PER100,' ');
+ if(p100&&/\b\d+(?:[.,]\d+)?\s*(?:g|gr|gramm?|ml)\b/.test(rest))add('portion',7);
+ if(/\b(?:portion\w*|serving|bowl|schuessel|schüssel|haelfte|hälfte|halb\w*|half)\b/.test(q)&&!known)add('portion',3);
+ if(/\b(?:ate|eaten|esse|esst|gegessen|cooked|gekocht|my share|anteil)\b/.test(q)&&(energy||p100))add('portion',2);
+ if(energy)add('product',2);
+ if(energy&&known)add('product',3);
+ if(!energy&&known&&q.split(' ').length<=4)add('product',2);
+ if(CLAIM.test(q)){const meaning=/\b(?:mean\w*|bedeut\w*|heisst|heiss|definition|really|wirklich|actually|tatsaechlich|tatsächlich|stand for|same as|dasselbe|gleiche|valid)\b/.test(q);add('claims',energy?(meaning?5:0):5)}
+ if(/\b(?:gelat\w*|halal|kosher|koscher)\b/.test(q))add('gelatin',6);
+ if(/\b(?:vegan\w*|vegetari\w*|pork|schweinefleisch|schweinegelat\w*)\b/.test(q))add('gelatin',energy?1:6);
+ if(energy&&ALCDRINK.test(q))add('drink',FOOD.test(q)?1:6);
+ if(!energy&&ALC.test(q))add('alcohol',6);
+ if(/\b(?:allerg\w*|may contain|traces?|spuren|precaution\w*|sulphites?|sulfites?|sulphur dioxide|sulfit\w*|schwefeldioxid)\b/.test(q))add('allergens',6);
+ if(ALLERGEN_FOOD.test(q))add('allergens',energy?1:(/\b(?:where|wo|listed|stehen|steht|contain\w*|enthalt\w*|enthält|free|frei|safe|sicher)\b/.test(q)?6:3));
+ if(/\b(?:ingredient\w*|zutat\w*)\b/.test(q))add('ingredients',5);
+ if(/\b(?:listed first|first ingredient|main ingredient|erster stelle|ganz oben|als erstes|oben in der liste|start with)\b/.test(q))add('ingredients',5);
+ if(!energy&&/\b(?:what.s in|what is in|what.s actually in|steckt|drin|inhaltsstoffe|made of|made from|besteht aus)\b/.test(q))add('ingredients',4);
+ if(!energy&&NUTRIENT.test(q))add('nutrients',3+(/\b(?:where|wo|find|finde|steht|stehen|difference|unterschied|what is|was ist)\b/.test(q)?1:0));
+ if(/\bdavon zucker|of which sugars/.test(q))add('nutrients',7);
+ if(!known&&/\b(?:sugar|zucker)\b/.test(q)&&/\b(?:added|zugesetzt\w*|hinzugefuegt)\b/.test(q)&&/\b(?:how|tell|check|spot|find|erkenne\w*|pruefen|prüfen)\b/.test(q)&&!/\b(?:mean\w*|bedeut\w*)\b/.test(q))add('ingredients',7);
+ if(energy&&!known&&/\b(?:kj|kilojoules?|mean\w*|bedeut\w*|unit|einheit\w*|difference|unterschied)\b/.test(q)&&/\b(?:label|pack|etikett|packung|kcal|kj)\b/.test(q))add('nutrients',7);
+ if(/\b(?:traffic.?lights?|ampel\w*|red,? amber|amber|reference intakes?|front.of.pack|back.of.pack|nutrition information|nutrition panel|high in (?:fat|sugar|salt|saturates)|per 100 ?(?:g|ml) (?:count|is|are)|nutrients? (?:does|must|have|has|is|are)|(?:what|which) nutrients?|welche naehrwerte|welche nährwerte)\b/.test(q))add('nutrients',7);
+ if(/\b(?:per day|a day|each day|daily|taeglich|täglich|am tag|pro tag|should i eat|sollte ich)\b/.test(q)&&energy)add('product',-5);
+ if(/\b(?:best.before|use.by|use by|expir\w*|mhd|shelf.?life|damaged (?:pack\w*|can\w*|jar\w*)|(?:within|past|after|beyond) (?:its|the) (?:date|dates)|mindesthaltbarkeit\w*|verbrauchsdatum|haltbar\w*|abgelaufen|ablaufdatum|storage|lagern|lagerung|aufbewahr\w*|shelf life|date on the pack|after the date)\b/.test(q))add('dates',6);
+ if(/\b(?:additive\w*|zusatzstoff\w*|sweeteners?|suessungsmittel|süssungsmittel|e.?nummer\w*|e.?numbers?|e\s?\d{3,4}[a-z]?|colou?rings?|food colou?rs?|farbstoff\w*|preservatives?|konservierungs\w*|emulsifiers?|emulgator\w*|aspartame|stevia|sucralose|geschmacksverst\w*|flavou?r enhancers?|glutamat\w*|hefeextrakt|yeast extract|emulgator\w*|emulsifier\w*)\b/.test(q))add('additives',energy?2:6);
+ if(energy&&/\b(?:this item|this product|this one|dieses produkt|diesem produkt|dieser artikel|das hier)\b|calories levels?$/.test(q)&&!known)add('clarify',7);
+ return s;
+}
+function routeScored(raw){
+ const q=prep(raw);
+ if(/\b(?:diabetes|diabetic\w*|diabetiker\w*)\b/.test(q)&&/\b(?:i|my|me|ich|mein\w*|mir|mich|with diabetes|bei diabetes|for diabetics|as a diabetic|als diabetiker\w*|fuer diabetiker\w*|für diabetiker\w*)\b/.test(q)&&!/\b(?:label\w*|etikett\w*|nutrition (?:table|label)|naehrwert\w*|nährwert\w*|ingredient\w*|zutat\w*|read|lesen|understand|verstehen)\b/.test(q))return 'medical';
+ if(/\b(?:diabetes|diabetic\w*|diabetiker\w*)\b/.test(q)&&/\b(?:caus\w*|cure\w*|prevent\w*|symptom\w*|ursache\w*|verursach\w*|heilen|vorbeug\w*|risk|risiko)\b/.test(q))return 'unknown';
+ if(/^(?:sugar|zucker)\W*$/.test(q))return 'unknown';
+ if(/^(?:calories|kalorien)\W*$/.test(q))return 'clarify';
+ const s=scores(q);let best='unknown',top=1.99;
+ for(const k of PRIORITY)if((s[k]||0)>top){top=s[k];best=k}
+ return best;
+}
+function route(raw){
+ const q=norm(raw);
+ const exact=topics.find(r=>r.examples.flat().some(e=>norm(e)===q));
+ return exact?exact.key:routeScored(raw);
+}
+// ---------- guides: catalogue with jurisdiction and curated topic coverage (0 none, 1 partial, 2 direct) ----------
+const eu='https://europa.eu/youreurope/business/product-rules-compliance/food/labelling-rules/index_';
+const G=[
+ {l:0,j:'UK',t:'Diabetes UK · Understanding food labels',u:'https://www.diabetes.org.uk/living-with-diabetes/eating/food-shopping-for-diabetes/understanding-food-labels',r:'Explains UK food labels and comparing nutrients per 100 g.',r2:'Erklärt britische Lebensmitteletiketten und den Vergleich von Nährwerten pro 100 g.',c:{compare:2,claims:1,ingredients:2,nutrients:1,portion:1,product:1}},
+ {l:1,j:'DE',t:'diabetesDE · Nährwerttabelle verstehen',u:'https://www.diabetesde.org/naehrwerttabelle-verstehen',r:'Erklärt die Zeilen der Nährwerttabelle und die Bezugsmenge.',r2:'Explains the rows of the German nutrition table and the reference quantity.',c:{nutrients:2,portion:1,product:1,compare:1}},
+ {l:0,j:'UK',t:'NHS · Food labels',u:'https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/how-to-read-food-labels/',r:'Introduces energy and nutrients on packaged food labels.',r2:'Führt in Energie und Nährstoffe auf Verpackungen ein, mit Grenzwerten und Ampelfarben.',c:{nutrients:2,ingredients:2,allergens:1,portion:1,product:1,compare:1}},
+ {l:0,j:'EU',t:'European Commission · Nutrition claims',u:'https://food.ec.europa.eu/food-safety/labelling-and-nutrition/nutrition-and-health-claims/nutrition-claims_en',r:'Lists the EU conditions for nutrition claims such as low fat, low sugars, reduced and light.',r2:'Nennt die EU-Bedingungen für Angaben wie fettarm, zuckerarm, reduziert und light.',c:{claims:2}},
+ {l:1,j:'DE',t:'Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli',u:'https://www.lebensmittelklarheit.de/fragen-antworten/angabe-30-prozent-weniger-zucker-auf-muesli',r:'Erklärt die Vergleichsbasis anhand einer konkreten Müslipackung.',r2:'Explains the comparison basis of a "less sugar" claim using a real muesli pack.',w:{claims:/\b(?:30|prozent|%|muesli|m(?:ue|ü)sli|weniger zucker|zuckerreduziert|reduziert\w*|vergleichbar\w*)/},c:{claims:2}},
+ {l:0,j:'UK',t:'NHS · Calories in alcohol',u:'https://www.nhs.uk/live-well/alcohol-advice/calories-in-alcohol/',r:'Lists example drinks and their calorie content.',r2:'Nennt Beispielgetränke und ihren Kaloriengehalt.',c:{drink:2}},
+ {l:1,j:'DE',t:'DGE · FAQ Alkohol',u:'https://www.dge.de/gesunde-ernaehrung/faq/alkohol/',r:'Erläutert den Energiegehalt von Alkohol anhand von Getränkebeispielen.',r2:'Explains the energy content of alcohol using example drinks.',c:{drink:1}},
+ {l:1,j:'DE',t:'Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?',u:'https://www.lebensmittelklarheit.de/fragen-antworten/gelatine-vom-schwein-oder-vom-rind',r:'Beantwortet die Frage, ob die Tierart aus der Gelatine-Angabe hervorgeht.',r2:'Answers whether the animal species can be read from the word gelatine on the label.',c:{gelatin:2}},
+ {l:1,j:'DE',t:'Lebensmittelklarheit · Alkohol in Lebensmitteln',u:'https://www.lebensmittelklarheit.de/informationen/alkohol-lebensmitteln-nicht-immer-leicht-zu-erkennen',r:'Erläutert erkennbare Zutaten und Kennzeichnungslücken bei Alkohol.',r2:'Explains how alcohol appears in ingredient lists and where labelling gaps are.',c:{alcohol:2}},
+ {b:1,l:0,j:'EU',t:'Your Europe · Food labelling',u:eu+'en.htm',r:'EU business guidance on mandatory package information, including how allergens are emphasised.',r2:'EU-Unternehmensinformationen zu Pflichtangaben, u. a. zur Hervorhebung von Allergenen.',c:{allergens:2,ingredients:1,dates:1,additives:1}},
+ {b:1,l:1,j:'EU',t:'Your Europe · Lebensmittelkennzeichnung',u:eu+'de.htm',r:'EU-Informationen für Unternehmen zur Kennzeichnung auf Verpackungen.',r2:'EU information for businesses on package labelling (in German).',c:{allergens:2,ingredients:1,dates:1,additives:1}},
+ {l:0,j:'INT',t:'Label Guide · Scaling a label to a portion',u:'#portionExample',r:'Step-by-step example using kcal per 100 g.',r2:'Rechenbeispiel mit kcal pro 100 g.',c:{portion:2,product:1,drink:1}},
+ {l:1,j:'INT',t:'Label Guide · Von 100 g zur Portion',u:'#portionExample',r:'Rechenbeispiel mit kcal pro 100 g.',r2:'Step-by-step example using kcal per 100 g.',c:{portion:2,product:1,drink:1}},
+ {l:0,j:'UK',t:'GOV.UK · Vegan food labelling',u:'https://www.gov.uk/understanding-food-labelling/vegan-food-labelling',r:'Explains that vegan claims do not guarantee that no animal-origin ingredient is present. Does not mention gelatine by name.',r2:'Erklärt, dass vegane Angaben nicht garantieren, dass keine tierischen Zutaten enthalten sind. Gelatine wird nicht genannt.',c:{gelatin:1}},
+ {b:1,l:0,j:'UK',t:'Bromley Trading Standards · Labelling of food that contains alcohol',u:'https://www.bromley.gov.uk/leaflet/335569/3/733/d',r:'Says foods containing alcohol need a full ingredients list and are treated differently from alcoholic drinks. Written for businesses.',r2:'Lebensmittel mit Alkohol brauchen eine vollständige Zutatenliste. Für Unternehmen geschrieben.',c:{alcohol:1}},
+ {l:0,j:'UK',t:'Veganuary · Vegan label reading guide',u:'https://veganuary.com/vegan-label-reading-guide/',r:'Says gelatine is made from animal parts, usually cows or pigs, and that some E-numbers are animal-derived.',r2:'Gelatine stammt aus tierischen Teilen, meist von Rindern oder Schweinen; manche E-Nummern sind tierisch.',c:{gelatin:1,additives:1}},
+ {l:0,j:'UK',t:'Vegetarian Society · How to skip food labels',u:'https://vegsoc.org/trademarks/how-to-skip-food-labels/',r:'Lists gelatine as an animal-derived ingredient and notes that not every ingredient must be disclosed.',r2:'Nennt Gelatine als tierische Zutat; nicht jede Zutat muss angegeben werden.',c:{gelatin:1,ingredients:1}},
+ {l:0,j:'IE',t:'FSAI · Shelf life: best before and use by dates',u:'https://www.fsai.ie/Consumer-Advice/Food-Labelling/Shelf-life-Best-before-and-Use-by-Dates',r:'Explains best before versus use by, which foods need no date, and not to eat food past its use by date.',r2:'Erklärt Mindesthaltbarkeits- und Verbrauchsdatum, Ausnahmen und dass abgelaufene Verbrauchsdaten nicht gegessen werden sollen.',c:{dates:2}},
+ {l:0,j:'UK',t:'GOV.UK · Allergen labelling',u:'https://www.gov.uk/understanding-food-labelling/allergen-labelling',r:'Lists the 14 allergens, how they are emphasised in the ingredients list, loose food and may-contain warnings.',r2:'Nennt die 14 Allergene, ihre Hervorhebung in der Zutatenliste, lose Ware und Spurenhinweise.',c:{allergens:2}},
+ {l:1,j:'DE',t:'Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen',u:'https://www.oekotest.de/essen-trinken/Lebensmittelkennzeichnung-Das-muss-auf-der-Verpackung-stehen_95712_1.html',r:'Zeigt Kennzeichnungslücken: Zusatzstoffe, Alkohol aus Aromen, Allergene, lose Ware, fettarm.',r2:'Shows labelling gaps: additives, alcohol from flavourings, allergens, loose goods, low fat.',w:{claims:/fettarm|fett|low fat/,additives:/\b(?:m(?:ue|ü)ssen|alle|lose\w*|nachfrage|erkennbar|deklarier\w*|kennzeichnungspflicht)\b/},c:{additives:2,alcohol:2,allergens:1,claims:2,ingredients:1}},
+ {l:1,j:'DE',t:'Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung',u:'https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/convenience-food-inhaltsstoffe-und-lebensmittelkennzeichnung-30449',r:'Erklärt Zutatenreihenfolge, Zusatzstoffe, Nährwerte pro 100 g, Portionsangaben, MHD und Verbrauchsdatum.',r2:'Explains ingredient order, additives, nutrition values per 100 g, portion sizes and date marking (in German).',c:{ingredients:2,additives:2,nutrients:2,portion:1,dates:2}},
+ {l:1,j:'DE',t:'Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?',u:'https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/lebensmittelkennzeichnung-was-muss-drauf-stehen-5430',r:'Erklärt Pflichtangaben: Zutatenreihenfolge, Zusatzstoffe, Nährwerte pro 100 g, MHD und Verbrauchsdatum, Allergene, lose Ware.',r2:'Explains mandatory information: ingredient order, additives, nutrition values per 100 g, dates, allergens, loose goods (in German).',c:{ingredients:2,additives:2,nutrients:2,dates:2,allergens:2}}
+];
+const guides=G.map(g=>[g.l,g.t,g.u,'','overview']);
+const origin={UK:['UK guidance: rules can differ in Germany.','Britische Quelle: In Deutschland können andere Regeln gelten.'],EU:['EU-wide rules, also valid in Germany.','EU-weite Regeln, auch in Deutschland gültig.'],DE:['German source.','Deutsche Quelle.'],INT:['Built-in example.','Eingebautes Beispiel.'],IE:['Irish source: EU rules, details can differ in Germany.','Irische Quelle: EU-Regeln, Einzelheiten können in Deutschland abweichen.']};
+function recommendations(task,language,q=''){
+ const rank=g=>G.map((x,i)=>({g:[x.l,x.t,x.u],i,level:Math.max(0,(x.c[task.key]||0)-(x.w&&x.w[task.key]&&!x.w[task.key].test(q)?1:0)),reason:x.l===lang()?x.r:x.r2,j:x.j,b:x.b||0})).filter(r=>r.g[0]===g&&r.level>0).sort((a,b)=>b.level-a.level||a.b-b.b||a.i-b.i);
+ const own=rank(language).slice(0,2);
+ if(own.some(r=>r.level===2))return own;
+ const direct=rank(1-language).find(r=>r.level===2);
+ return direct?[{...direct,other:true},...own]:own;
+}
+// ---------- quantity ----------
+function quantity(q){
+ let usOz=false;
+ q=q.replace(/(\d+(?:[.,]\d+)?)\s*(?:fl\.?\s*oz|fluid ounces?)\b/g,(m,n)=>{usOz=true;return Math.round(Number(n.replace(',','.'))*29.5735*10)/10+' ml'});
+ const hits=[...q.matchAll(volumePattern)];
+ if(hits.length!==1)return null;
+ const [token,number,unit]=hits[0],parts=number.replace(',','.').split('/').map(Number);
+ const single=parts[0]/(parts[1]??1)*({ml:1,cl:10}[unit]??1000);
+ let context=q;
+ for(const p of products)context=context.replace(p[1],' ');
+ context=context.replace(token,' @ ').replace(/\b(one|two|three|four|ein|zwei|drei|vier)\b/g,w=>String(countWords[w]));
+ if(/half|halb|viertel|cups?|\boz\b|dozen|several|five|six|seven|acht|fünf|sechs|[-+]\s*@|\d\s*@\s*\d/.test(context))return null;
+ const nums=context.match(/\d+/g)||[];
+ if(nums.length>1)return null;
+ if(nums.length&&!/(?:\b\d+\s*(?:[x×]|-?pack\s+(?:of\s+)?|(?:cans?|bottles?|dosen?|flaschen?)\s*(?:of|à|je)?\s*)?\s*@|@\s*[x×]\s*\d+\b)/.test(context))return null;
+ const count=Number(nums[0]??1),total=count*single;
+ return Number.isFinite(total)&&total>0&&total<=100000?{count,single,total,usOz}:null;
+}
+function decimal(raw){const v=String(raw).trim();return /^\d+(?:[.,]\d+)?$/.test(v)?Number(v.replace(',','.')):NaN}
+function input(parent,label,value){
+ const l=node('label',label),i=node('input');i.type='text';i.inputMode='decimal';i.required=true;i.value=value;l.append(i);parent.append(l);return i;
+}
+// ---------- calculators ----------
+function calc(parent,key,q){
+ const cmp=key==='compare',known=key==='product'&&productMatch(q);
+ const fluid=key==='drink'||known||/\d\s*(?:ml|cl|l|liter|litre|liters|litres)\b/.test(q)||(DRINKY.test(q)&&!/melon|honey\s*dew/.test(q));
+ const f=node('form'),u=node('select');const ul=node('label',t('Label basis','Bezugsmenge'));ul.append(u);f.append(ul);
+ opt(u,'g',t('per 100 g','pro 100 g'));opt(u,'ml',t('per 100 ml','pro 100 ml'));u.value=fluid?'ml':'g';
+ const metrics=[['kcal','kcal','kcal'],['sugars',t('sugars (g)','Zucker (g)'),t('g sugars','g Zucker')],['carbs',t('carbohydrates (g)','Kohlenhydrate (g)'),t('g carbohydrates','g Kohlenhydrate')],['salt',t('salt (g)','Salz (g)'),t('g salt','g Salz')]];
+ const metric=node('select');
+ if(cmp){const ml=node('label',t('Compare:','Vergleichen:'));ml.append(metric);f.append(ml);for(const m of metrics)opt(metric,m[0],m[1]);
+  if(/zucker|sugar/.test(q))metric.value='sugars';else if(/kohlenhydrat|carb/.test(q))metric.value='carbs';else if(/salz|salt/.test(q))metric.value='salt';
+  f.append(node('p',t('A is the first food you name, B the second. Enter the same nutrient for both, as printed on the packs.','A ist das zuerst genannte Lebensmittel, B das zweite. Geben Sie für beide denselben Nährstoff laut Packung ein.')))}
+ const note=node('p');
+ if(known){
+  const info=node('p',t('Possible match: ','Möglicher Treffer: ')+known[0]+(known[3]?'':t(' (regular)',' (Original)'))+' · KFC Deutschland. ');
+  const a=node('a',t('View listing','Produkteintrag ansehen'));a.href=kfc;info.append(a);f.append(info);
+ }else if(key==='product')f.append(node('p',t('Exact product or variant unverified. Use the values printed on your package.','Produkt oder Variante unbestätigt. Bitte die Angaben auf Ihrer Packung verwenden.')));
+ const a=input(f,'',''),b=input(f,'',''),result=node('output');
+ const label=()=>{const m=metrics.find(x=>x[0]===metric.value)||metrics[0];return m};
+ function units(){a.parentNode.firstChild.textContent=cmp?'A · '+label()[1]+' / 100 '+u.value:'kcal / 100 '+u.value;b.parentNode.firstChild.textContent=cmp?'B · '+label()[1]+' / 100 '+u.value:t('Total amount consumed','Gesamte verzehrte Menge')+' ('+u.value+')';result.textContent=''}
+ for(const field of [a,b])field.parentNode.insertBefore(document.createTextNode(' '),field);
+ units();
+ u.onchange=()=>{
+  const hadEntries=a.value||b.value;
+  a.value='';b.value='';units();
+  note.textContent=hadEntries?t('Entries cleared. Enter values for the new unit.','Eingaben gelöscht. Bitte Werte für die neue Einheit eingeben.'):'';
+ };
+ metric.onchange=()=>{const had=a.value||b.value;a.value='';b.value='';units();note.textContent=had?t('Entries cleared because the nutrient changed.','Eingaben gelöscht, weil der Nährstoff gewechselt wurde.'):''};
+ if(known)btn(f,t('Use this exact variant','Genau diese Variante verwenden'),()=>{u.value='ml';units();a.value=known[2];const qty=quantity(q);b.value=qty?qty.total:'';
+  note.textContent=qty?t('Interpreted volume: ','Erkannte Menge: ')+qty.count+' × '+qty.single+' ml = '+qty.total+' ml'+(qty.usOz?t(' (converted from US fl oz, 1 fl oz = 29.57 ml)',' (umgerechnet aus US-fl-oz, 1 fl oz = 29,57 ml)'):''):t('Please enter the total millilitres you consumed.','Bitte die gesamte Trinkmenge in ml eingeben.');
+  if(qty)f.requestSubmit();else b.focus()});
+ f.append(note);result.setAttribute('aria-label',t('Calculation result','Rechenergebnis'));const go=node('button',t('Calculate','Berechnen'));go.type='submit';f.append(go,result);parent.append(f);
+ f.oninput=()=>result.textContent='';
+ f.onsubmit=e=>{e.preventDefault();const x=decimal(a.value),y=decimal(b.value);
+  const maxRate=cmp&&metric.value!=='kcal'?100:1000;
+  if(!Number.isFinite(x)||!Number.isFinite(y)||x>maxRate||y>(cmp?maxRate:100000)){
+   result.textContent=t('Check both entries and the units. Use one decimal comma or point and ordinary portion sizes.','Bitte beide Werte und Einheiten prüfen. Dezimalpunkt oder Komma und übliche Portionsmengen verwenden.');return}
+  const fmt=n=>n.toLocaleString(lang()?'de':'en',{maximumFractionDigits:2});
+  const per=t('per','pro')+' 100 '+u.value;
+  result.textContent=cmp?(x===y?t('Equal values','Gleiche Werte')+' '+per:(x<y?'A':'B')+t(' is lower by ',' ist niedriger um ')+fmt(Math.abs(x-y))+' '+label()[2]+' '+per):fmt(x)+' × '+fmt(y)+' ÷ 100 = '+fmt(x*y/100)+' kcal';result.scrollIntoView?.({block:'nearest'});};
+}
+// ---------- guidance text ----------
+function guidance(task,q){
+ if(task.key==='claims'){
+  if(/added|zusatz|zugesetz/.test(q))return t('“No added sugars” concerns what was added during production. Naturally occurring sugars can still appear in the nutrition table. Compare the sugars row per 100 g or 100 ml.','„Ohne Zuckerzusatz“ bezieht sich auf die Herstellung. Natürlich vorkommender Zucker kann weiterhin in der Nährwerttabelle stehen. Vergleichen Sie die Zeile „davon Zucker“ pro 100 g oder 100 ml.');
+  if(/\blight\b|\blite\b/.test(q))return t('“Light” follows the EU conditions for “reduced”: at least 30% less of the named nutrient than a similar product (25% for salt), and the label must say what was reduced. Compare the actual values per 100 g or 100 ml.','Für „Light“ gelten die EU-Bedingungen für „reduziert“: mindestens 30 % weniger des genannten Nährstoffs als bei einem vergleichbaren Produkt (bei Salz 25 %), und die Packung muss nennen, was reduziert wurde. Vergleichen Sie die Werte pro 100 g oder 100 ml.');
+  if(/sugars?.free|sugar.?free|zuckerfrei/.test(q))return t('“Sugars-free” has a legal limit: no more than 0.5 g of sugars per 100 g or 100 ml. Check the sugars row in the nutrition table. “No added sugars” is a different claim.','„Zuckerfrei“ hat eine rechtliche Grenze: höchstens 0,5 g Zucker pro 100 g oder 100 ml. Prüfen Sie die Zeile „davon Zucker“. „Ohne Zuckerzusatz“ ist eine andere Angabe.');
+  if(/low sugar|zuckerarm/.test(q))return t('“Low sugar” means no more than 5 g of sugars per 100 g for solids, or 2.5 g per 100 ml for liquids.','„Zuckerarm“ heißt: höchstens 5 g Zucker pro 100 g bei festen Lebensmitteln oder 2,5 g pro 100 ml bei Flüssigkeiten.');
+  if(/low fat|fettarm/.test(q))return t('“Low fat” is a nutrition claim. The linked EU guide lists its conditions for solids and liquids.','„Fettarm“ ist eine Nährwertangabe. Prüfen Sie die EU-Bedingungen für feste und flüssige Lebensmittel.');
+  if(/reduced|reduziert/.test(q))return t('“Reduced” is a comparison with a similar product. The required reduction depends on the nutrient. To see the amount present, compare the values per 100 g or 100 ml.','„Reduziert“ bezieht sich auf ein vergleichbares Produkt. Die erforderliche Verringerung hängt vom Nährstoff ab. Vergleichen Sie für die enthaltene Menge die Werte pro 100 g oder 100 ml.');
+ }
+ if(task.key==='nutrients'&&/fibre|fiber|ballaststoff/.test(q))return t('Look for “Ballaststoffe” on a German nutrition table. If the fibre row is missing, its value is unknown from this table.','Suchen Sie die Zeile „Ballaststoffe“. Fehlt sie, lässt sich die Menge aus dieser Tabelle nicht bestimmen.');
+ if(task.key==='dates')return t('“Mindestens haltbar bis” means “best before” (quality). “Zu verbrauchen bis” means “use by” (safety). Check which wording appears next to the date. This guide cannot tell you whether a particular product is still safe.','„Mindestens haltbar bis“ ist ein Qualitätsdatum. „Zu verbrauchen bis“ ist ein Sicherheitsdatum. Prüfen Sie den Wortlaut neben dem Datum. Ob ein bestimmtes Produkt noch sicher ist, kann dieser Ratgeber nicht beurteilen.');
+ return task.body[lang()];
+}
+// ---------- rendering ----------
+let active='', selectedQuestion='';
+function submitQuestion(raw){
+ selectedQuestion='';
+ const whole=route(raw);
+ if(whole==='medical'||whole==='compare'){show(whole);return}
+ const parts=raw.split(/\s+(?:and|und)\s+(?=(?:how|does|is|what|wie|enthält|ist|was)\b)/i);
+ const candidates=parts.map(question=>({question,key:route(question)})).filter(({key})=>topics.some(task=>task.key===key));
+ if(new Set(candidates.map(({key})=>key)).size<2){show(whole);return}
+ show('multiple');
+ const box=$('out');
+ for(const {question,key} of candidates){
+  const task=topics.find(item=>item.key===key);
+  btn(box,task.title[lang()],()=>{selectedQuestion=question;show(key)});
+ }
+}
+
+function show(key){
+ active=key;
+ const box=$('out');clear(box);box.hidden=false;
+ const raw=selectedQuestion||$('q').value,q=prep(raw);
+ if(key==='multiple'){box.append(node('h2',t('Which part should we answer first?','Welche Teilfrage möchten Sie zuerst klären?')));return}
+ if(selectedQuestion)btn(box,t('Back to both questions','Zurück zu beiden Fragen'),()=>submitQuestion($('q').value));
+ if(key==='medical'){box.append(node('h2',t('Please ask your care team','Bitte fragen Sie Ihr Behandlungsteam')),node('p',t('This guide explains food labels. It cannot advise on medication, insulin or dosing. Please ask your doctor, diabetes team or pharmacist.','Dieser Ratgeber erklärt Lebensmitteletiketten. Er kann nicht zu Medikamenten, Insulin oder Dosierung beraten. Bitte fragen Sie Ihre Ärztin, Ihr Diabetesteam oder Ihre Apotheke.')));return}
+ const task=topics.find(r=>r.key===key);
+ if(!task){box.append(node('h2',key==='clarify'?t('Which calorie question?','Welche Kalorienfrage?'):t('Which label task fits?','Welche Aufgabe passt?')));
+  if(key!=='clarify')box.append(node('p',t('I could not match that to a label task. Pick the closest one:','Das passt zu keiner Etikettenaufgabe. Wählen Sie die nächstliegende:')));
+  for(const r of (key==='clarify'?topics.slice(0,3):topics))btn(box,r.title[lang()],()=>show(r.key));return}
+ box.append(node('h2',task.title[lang()]),node('p',guidance(task,q)));
+ if(['portion','product','compare','drink'].includes(key))calc(box,key,q);
+ renderGuides(task,box,q);
+}
+function renderGuides(task,box,q=''){
+ const group=node('div');group.id='guideList';box.append(group);
+ const items=recommendations(task,lang(),q);
+ const list=node('ol');for(const {g,reason,level,j,other} of items){const li=node('li'),a=node('a',g[1]);a.href=g[2];a.target='_blank';a.rel='noopener';li.append(a,node('small',reason),node('small',origin[j][lang()]));if(other)li.append(node('small',t('In German: covers this topic directly.','Auf Englisch: deckt dieses Thema direkt ab.')));if(level<2)li.append(node('small',t('Covers this topic only in part.','Deckt dieses Thema nur teilweise ab.')));list.append(li)}
+ if(items.some(r=>r.g[2]==='#portionExample')){
+  const example=node('details');example.id='portionExample';
+  example.append(node('summary',t('Worked portion example','Rechenbeispiel zur Portion')),node('p',t('Suppose a label gives 240 kcal per 100 g. A 75 g bowl contains 75 ÷ 100 = 0.75 of that amount. Multiply 240 × 0.75 = 180 kcal.','Ein Etikett nennt 240 kcal pro 100 g. Eine Schüssel mit 75 g entspricht 75 ÷ 100 = 0,75 dieser Menge. Also: 240 × 0,75 = 180 kcal.')));group.append(example);
+  const local=list.querySelector('a[href="#portionExample"]');local.removeAttribute('target');local.onclick=()=>example.open=true;
+ }
+ group.append(node('h3',t('Recommended reading','Empfohlene Ratgeber')),list);
+ if(!items.length){group.append(node('p',t('No task-specific English guide is available in this catalogue. German source:','Keine passende deutschsprachige Quelle vorhanden. Englische Quelle:')));
+  for(const {g} of recommendations(task,1-lang(),q)){const link=node('a',g[1]);link.href=g[2];link.target='_blank';link.rel='noopener';group.append(link)}}
+}
+function start(){document.documentElement.lang=lang()?'de':'en';$('h').textContent=t('Understand your food label','Lebensmitteletiketten verstehen');$('ql').textContent=t('What would you like to know?','Was möchten Sie wissen?');$('q').placeholder=t('e.g. Which cereal has less sugar?','z. B. Welches Müsli enthält weniger Zucker?');$('submit').textContent=t('Find guidance','Ratgeber finden');$('browse').textContent=t('Explore 36 example questions','36 Beispielfragen entdecken');const ex=$('examples');clear(ex);for(const r of topics){const group=node('div');group.className='chips';ex.append(node('h3',r.title[lang()]),group);for(const question of r.examples[lang()])btn(group,question,()=>{$('q').value=question;selectedQuestion='';show(r.key);$('out').scrollIntoView()})}if(active==='multiple')submitQuestion($('q').value);else if($('q').value.trim())show(active||route($('q').value));else $('out').hidden=true}
+$('ask').onsubmit=e=>{e.preventDefault();submitQuestion($('q').value)};$('lang').onchange=()=>{
+ const f=$('out').querySelector('form');
+ const values=f?Array.from(f.querySelectorAll('input'),i=>i.value):[];
+ const indices=f?Array.from(f.querySelectorAll('select'),u=>u.selectedIndex):[];
+ const hadResult=Boolean(f?.querySelector('output')?.textContent);
+ start();
+ const form=$('out').querySelector('form');
+ if(form&&values.length){Array.from(form.querySelectorAll('select')).forEach((u,i)=>{u.selectedIndex=indices[i];u.onchange()});Array.from(form.querySelectorAll('input')).forEach((a,i)=>a.value=values[i]);if(hadResult)form.requestSubmit()}
+
+};$('q').oninput=()=>{active='';selectedQuestion='';$('out').hidden=true};start();
+</script></html>

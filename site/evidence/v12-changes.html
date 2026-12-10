@@ -1,0 +1,19 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>v12 interface changes</title><style>body{font:16px/1.6 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:16px;color:#1d2b24;background:#f5f4ec}table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #b9c2b8;padding:4px 8px;text-align:left}code{background:#e6e9df;padding:1px 4px;border-radius:3px;word-break:break-all}a{color:#1b4d3e}</style><p><a href="../about.html">← About / evidence</a> · <a href="../index.html">Open the app</a></p><h1>LabelGuide v12: interface-only revision of v11</h1>
+<p>Build: <code>LabelGuide-v12.html</code>, SHA-256 <code>2466c54b364dade0838c249a1daf349e59cf46576fa5b8b5c6ab1b5766eed274</code> (read-only copy of v11 plus 3 text changes). v11 (<code>bc92871a...d166b</code>) is untouched and remains the build that Set 4 was evaluated on.</p>
+<h2>Changes (from the v11 demo audit)</h2>
+<ol>
+<li>When no shown guide directly covers the topic, the app says "No guide in this catalogue directly answers this question. The links below are related reading only." and the heading becomes "Related reading only" (DE: "Nur ergänzende Lektüre"). Previously: "Recommended reading".</li>
+<li>A compare question that also mentions a portion shows: "Your question has two parts. This compares the two labels; to scale a label to your portion, ask that separately."</li>
+<li>Product check with no stored listing: the intro now reads "No stored product listing matches. Enter the value printed on your package." (previously asked the user to choose a listing that was not offered).
+No change to routing, catalogue, ranking or calculators.</li>
+</ol>
+<h2>Verification</h2>
+<ul>
+<li>Set 4 replay in Chromium 158: detected topic and ordered guides identical to v11 in 24/24 questions (<code>replay_set4.json</code> here). So the Set 4 relevance results of v11 carry over to v12 unchanged; only the label above the list differs.</li>
+<li>Full browser regression (<code>run_audit.js</code>, 253 rows, desktop 1440 and mobile): identical statuses to v11 on every row (A 144/144, R 8/8, E 8 + 1 partial, C 52 + 3 partial + 1 stale expectation, B 32 + 2 partial + 2 "fail" that are harness expectations: the app opens a "Which part should we answer first?" chooser for multi-part questions, which is intended).</li>
+<li>Demo scenarios (12 x 2 viewports): 0 console errors, 0 overflow; <code>demo_check.json</code>, <code>screenshots/</code>.</li>
+</ul>
+<h2>Remaining known limits (not faults in the code, not fixed)</h2>
+<p>Catalogue answers only ~11/24 public questions; 6 of 7 no-guide cases are missing guides; K09-type phrasing is not routed; KFC Deutschland calorie values unverified; UK/IE guides are labelled but not tested with shoppers; single AI grader. "No faults" cannot be guaranteed: this is the tested state.</p>
+<h2>Which build to cite</h2>
+<p>Cite v11 for the Set 4 evaluation. If you demo v12, say it is v11 with three interface text changes and identical rankings (replay evidence above).</p>

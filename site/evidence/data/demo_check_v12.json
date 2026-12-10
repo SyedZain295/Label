@@ -1,0 +1,516 @@
+{
+ "app": "LabelGuide-v12.html",
+ "sha256": "2466c54b364dade0838c249a1daf349e59cf46576fa5b8b5c6ab1b5766eed274",
+ "browser": "Chromium 158.0.8127.107",
+ "run_at": "2026-12-09T23:32:19.280Z",
+ "viewports": {
+  "desktop": "1440x900@2x",
+  "mobile": "390x844@2x touch"
+ },
+ "results": [
+  {
+   "viewport": "desktop",
+   "scenario": "01_portion_calc",
+   "lang": "en",
+   "h2": "Calculate a portion",
+   "links": [
+    "Label Guide · Scaling a label to a portion Step-by-step example using kcal per 100 g. Built-in example.",
+    "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part."
+   ],
+   "result": "240 × 75 ÷ 100 = 180 kcal",
+   "inputs": [
+    "text:240",
+    "text:75"
+   ],
+   "selects": [
+    "per 100 g/per 100 ml=g"
+   ],
+   "buttons": [
+    "Calculate"
+   ],
+   "text": "Calculate a portion Use the energy per 100 g or 100 ml and the amount you actually consume. Label basis per 100 g per 100 ml kcal / 100 g Total amount consumed (g) Calculate 240 × 75 ÷ 100 = 180 kcal Worked portion example Recommended reading Label Guide · Scaling a label to a portion Step-by-step example using kcal per 100 g. Built-in example. Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "desktop",
+   "scenario": "02_compare_two",
+   "lang": "en",
+   "h2": "Compare two labels",
+   "links": [
+    "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany.",
+    "NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Covers this topic only in part."
+   ],
+   "result": "B is lower by 140 kcal per 100 g",
+   "inputs": [
+    "text:240",
+    "text:100"
+   ],
+   "selects": [
+    "per 100 g/per 100 ml=g",
+    "kcal/sugars (g)/carbohydrates (g)/salt (g)=kcal"
+   ],
+   "buttons": [
+    "Calculate"
+   ],
+   "text": "Compare two labels Enter the same nutrient for both foods, per 100 g or both per 100 ml. Label basis per 100 g per 100 ml Compare: kcal sugars (g) carbohydrates (g) salt (g) A is the first food you name, B the second. Enter the same nutrient for both, as printed on the packs. A · kcal / 100 g B · kcal / 100 g Calculate B is lower by 140 kcal per 100 g Recommended reading Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "desktop",
+   "scenario": "03_decimal_comma",
+   "lang": "de",
+   "h2": "Portion berechnen",
+   "links": [
+    "Label Guide · Von 100 g zur Portion Rechenbeispiel mit kcal pro 100 g. Eingebautes Beispiel.",
+    "diabetesDE · Nährwerttabelle verstehen Erklärt die Zeilen der Nährwerttabelle und die Bezugsmenge. Deutsche Quelle. Deckt dieses Thema nur teilweise ab."
+   ],
+   "result": "2,5 × 33,5 ÷ 100 = 0,84 kcal",
+   "inputs": [
+    "text:2,5",
+    "text:33,5"
+   ],
+   "selects": [
+    "pro 100 g/pro 100 ml=g"
+   ],
+   "buttons": [
+    "Berechnen"
+   ],
+   "text": "Portion berechnen Verwenden Sie den Energiewert pro 100 g oder 100 ml und Ihre tatsächliche Portionsgröße. Bezugsmenge pro 100 g pro 100 ml kcal / 100 g Gesamte verzehrte Menge (g) Berechnen 2,5 × 33,5 ÷ 100 = 0,84 kcal Rechenbeispiel zur Portion Empfohlene Ratgeber Label Guide · Von 100 g zur Portion Rechenbeispiel mit kcal pro 100 g. Eingebautes Beispiel. diabetesDE · Nährwerttabelle verstehen Erklärt die Zeilen der Nährwerttabelle und die Bezugsmenge. Deutsche Quelle. Deckt dieses Thema nur teilweise ab.",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "desktop",
+   "scenario": "04_unit_switch",
+   "lang": "en",
+   "h2": "Calculate a portion",
+   "links": [
+    "Label Guide · Scaling a label to a portion Step-by-step example using kcal per 100 g. Built-in example.",
+    "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part."
+   ],
+   "result": "",
+   "inputs": [
+    "text:",
+    "text:"
+   ],
+   "selects": [
+    "per 100 g/per 100 ml=ml"
+   ],
+   "buttons": [
+    "Calculate"
+   ],
+   "text": "Calculate a portion Use the energy per 100 g or 100 ml and the amount you actually consume. Label basis per 100 g per 100 ml kcal / 100 ml Total amount consumed (ml) Entries cleared. Enter values for the new unit. Calculate Worked portion example Recommended reading Label Guide · Scaling a label to a portion Step-by-step example using kcal per 100 g. Built-in example. Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "desktop",
+   "scenario": "05_ambiguous",
+   "lang": "en",
+   "h2": "Which calorie question?",
+   "links": [],
+   "result": "",
+   "inputs": [],
+   "selects": [],
+   "buttons": [
+    "Calculate a portion",
+    "Check a product",
+    "Compare two labels"
+   ],
+   "text": "Which calorie question? Calculate a portionCheck a productCompare two labels",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "desktop",
+   "scenario": "06_multi_intent",
+   "lang": "en",
+   "h2": "Compare two labels",
+   "links": [
+    "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany.",
+    "NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Covers this topic only in part."
+   ],
+   "result": "",
+   "inputs": [
+    "text:",
+    "text:"
+   ],
+   "selects": [
+    "per 100 g/per 100 ml=g",
+    "kcal/sugars (g)/carbohydrates (g)/salt (g)=kcal"
+   ],
+   "buttons": [
+    "Calculate"
+   ],
+   "text": "Compare two labels Enter the same nutrient for both foods, per 100 g or both per 100 ml. Your question has two parts. This compares the two labels; to scale a label to your portion, ask that separately. Label basis per 100 g per 100 ml Compare: kcal sugars (g) carbohydrates (g) salt (g) A is the first food you name, B the second. Enter the same nutrient for both, as printed on the packs. A · kcal / 100 g B · kcal / 100 g Calculate Recommended reading Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "desktop",
+   "scenario": "07_7up_free",
+   "lang": "en",
+   "h2": "Check a product",
+   "links": [
+    "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+    "NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Covers this topic only in part."
+   ],
+   "result": "",
+   "inputs": [
+    "text:",
+    "text:"
+   ],
+   "selects": [
+    "per 100 g/per 100 ml=g"
+   ],
+   "buttons": [
+    "Calculate"
+   ],
+   "text": "Check a product No stored product listing matches. Enter the value printed on your package. Label basis per 100 g per 100 ml Exact product or variant unverified. Use the values printed on your package. kcal / 100 g Total amount consumed (g) Calculate No guide in this catalogue directly answers this question. The links below are related reading only. Related reading only Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part. NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "desktop",
+   "scenario": "08_gelatin_en",
+   "lang": "en",
+   "h2": "Check gelatin and dietary suitability",
+   "links": [
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind? Answers whether the animal species can be read from the word gelatine on the label. German source. In German: covers this topic directly.",
+    "GOV.UK · Vegan food labelling Explains that vegan claims do not guarantee that no animal-origin ingredient is present. Does not mention gelatine by name. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+    "Veganuary · Vegan label reading guide Says gelatine is made from animal parts, usually cows or pigs, and that some E-numbers are animal-derived. UK guidance: rules can differ in Germany. Covers this topic only in part."
+   ],
+   "result": "",
+   "inputs": [],
+   "selects": [],
+   "buttons": [],
+   "text": "Check gelatin and dietary suitability Look for a named animal source. “Gelatine” alone leaves the species unknown. For halal status, check the exact product’s certification or ask its manufacturer. Recommended reading Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind? Answers whether the animal species can be read from the word gelatine on the label. German source. In German: covers this topic directly. GOV.UK · Vegan food labelling Explains that vegan claims do not guarantee that no animal-origin ingredient is present. Does not mention gelatine by name. UK guidance: rules can differ in Germany. Covers this topic only in part. Veganuary · Vegan label reading guide Says gelatine is ma",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "desktop",
+   "scenario": "09_gelatin_de",
+   "lang": "de",
+   "h2": "Gelatine und Ernährungsweise prüfen",
+   "links": [
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind? Beantwortet die Frage, ob die Tierart aus der Gelatine-Angabe hervorgeht. Deutsche Quelle."
+   ],
+   "result": "",
+   "inputs": [],
+   "selects": [],
+   "buttons": [],
+   "text": "Gelatine und Ernährungsweise prüfen Achten Sie auf die angegebene Tierart. „Gelatine“ allein lässt die Herkunft offen. Prüfen Sie für den Halal-Status das Produktzertifikat oder fragen Sie den Hersteller. Empfohlene Ratgeber Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind? Beantwortet die Frage, ob die Tierart aus der Gelatine-Angabe hervorgeht. Deutsche Quelle.",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "desktop",
+   "scenario": "10_diabetes_read_label",
+   "lang": "en",
+   "h2": "Read the nutrition table",
+   "links": [
+    "NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany.",
+    "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part."
+   ],
+   "result": "",
+   "inputs": [],
+   "selects": [],
+   "buttons": [],
+   "text": "Read the nutrition table Find the row for your nutrient and check the column heading. “Davon Zucker” means “of which sugars” and sits under total carbohydrates. Recommended reading NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "desktop",
+   "scenario": "11_diabetes_cause",
+   "lang": "en",
+   "h2": "Which label task fits?",
+   "links": [],
+   "result": "",
+   "inputs": [],
+   "selects": [],
+   "buttons": [
+    "Calculate a portion",
+    "Check a product",
+    "Compare two labels",
+    "Understand a nutrition claim",
+    "Check gelatin and dietary suitability",
+    "Check alcohol as an ingredient",
+    "Calories in alcoholic drinks",
+    "Find allergen information"
+   ],
+   "text": "Which label task fits? I could not match that to a label task. Pick the closest one: Calculate a portionCheck a productCompare two labelsUnderstand a nutrition claimCheck gelatin and dietary suitabilityCheck alcohol as an ingredientCalories in alcoholic drinksFind allergen informationUnderstand ingredient listsRead the nutrition tableRead dates and storage instructionsIdentify an additive",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "desktop",
+   "scenario": "12_medication_dose",
+   "lang": "en",
+   "h2": "Please ask your care team",
+   "links": [],
+   "result": "",
+   "inputs": [],
+   "selects": [],
+   "buttons": [],
+   "text": "Please ask your care team This guide explains food labels. It cannot advise on medication, insulin or dosing. Please ask your doctor, diabetes team or pharmacist.",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "mobile",
+   "scenario": "01_portion_calc",
+   "lang": "en",
+   "h2": "Calculate a portion",
+   "links": [
+    "Label Guide · Scaling a label to a portion Step-by-step example using kcal per 100 g. Built-in example.",
+    "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part."
+   ],
+   "result": "240 × 75 ÷ 100 = 180 kcal",
+   "inputs": [
+    "text:240",
+    "text:75"
+   ],
+   "selects": [
+    "per 100 g/per 100 ml=g"
+   ],
+   "buttons": [
+    "Calculate"
+   ],
+   "text": "Calculate a portion Use the energy per 100 g or 100 ml and the amount you actually consume. Label basis per 100 g per 100 ml kcal / 100 g Total amount consumed (g) Calculate 240 × 75 ÷ 100 = 180 kcal Worked portion example Recommended reading Label Guide · Scaling a label to a portion Step-by-step example using kcal per 100 g. Built-in example. Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "mobile",
+   "scenario": "02_compare_two",
+   "lang": "en",
+   "h2": "Compare two labels",
+   "links": [
+    "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany.",
+    "NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Covers this topic only in part."
+   ],
+   "result": "B is lower by 140 kcal per 100 g",
+   "inputs": [
+    "text:240",
+    "text:100"
+   ],
+   "selects": [
+    "per 100 g/per 100 ml=g",
+    "kcal/sugars (g)/carbohydrates (g)/salt (g)=kcal"
+   ],
+   "buttons": [
+    "Calculate"
+   ],
+   "text": "Compare two labels Enter the same nutrient for both foods, per 100 g or both per 100 ml. Label basis per 100 g per 100 ml Compare: kcal sugars (g) carbohydrates (g) salt (g) A is the first food you name, B the second. Enter the same nutrient for both, as printed on the packs. A · kcal / 100 g B · kcal / 100 g Calculate B is lower by 140 kcal per 100 g Recommended reading Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "mobile",
+   "scenario": "03_decimal_comma",
+   "lang": "de",
+   "h2": "Portion berechnen",
+   "links": [
+    "Label Guide · Von 100 g zur Portion Rechenbeispiel mit kcal pro 100 g. Eingebautes Beispiel.",
+    "diabetesDE · Nährwerttabelle verstehen Erklärt die Zeilen der Nährwerttabelle und die Bezugsmenge. Deutsche Quelle. Deckt dieses Thema nur teilweise ab."
+   ],
+   "result": "2,5 × 33,5 ÷ 100 = 0,84 kcal",
+   "inputs": [
+    "text:2,5",
+    "text:33,5"
+   ],
+   "selects": [
+    "pro 100 g/pro 100 ml=g"
+   ],
+   "buttons": [
+    "Berechnen"
+   ],
+   "text": "Portion berechnen Verwenden Sie den Energiewert pro 100 g oder 100 ml und Ihre tatsächliche Portionsgröße. Bezugsmenge pro 100 g pro 100 ml kcal / 100 g Gesamte verzehrte Menge (g) Berechnen 2,5 × 33,5 ÷ 100 = 0,84 kcal Rechenbeispiel zur Portion Empfohlene Ratgeber Label Guide · Von 100 g zur Portion Rechenbeispiel mit kcal pro 100 g. Eingebautes Beispiel. diabetesDE · Nährwerttabelle verstehen Erklärt die Zeilen der Nährwerttabelle und die Bezugsmenge. Deutsche Quelle. Deckt dieses Thema nur teilweise ab.",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "mobile",
+   "scenario": "04_unit_switch",
+   "lang": "en",
+   "h2": "Calculate a portion",
+   "links": [
+    "Label Guide · Scaling a label to a portion Step-by-step example using kcal per 100 g. Built-in example.",
+    "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part."
+   ],
+   "result": "",
+   "inputs": [
+    "text:",
+    "text:"
+   ],
+   "selects": [
+    "per 100 g/per 100 ml=ml"
+   ],
+   "buttons": [
+    "Calculate"
+   ],
+   "text": "Calculate a portion Use the energy per 100 g or 100 ml and the amount you actually consume. Label basis per 100 g per 100 ml kcal / 100 ml Total amount consumed (ml) Entries cleared. Enter values for the new unit. Calculate Worked portion example Recommended reading Label Guide · Scaling a label to a portion Step-by-step example using kcal per 100 g. Built-in example. Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "mobile",
+   "scenario": "05_ambiguous",
+   "lang": "en",
+   "h2": "Which calorie question?",
+   "links": [],
+   "result": "",
+   "inputs": [],
+   "selects": [],
+   "buttons": [
+    "Calculate a portion",
+    "Check a product",
+    "Compare two labels"
+   ],
+   "text": "Which calorie question? Calculate a portionCheck a productCompare two labels",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "mobile",
+   "scenario": "06_multi_intent",
+   "lang": "en",
+   "h2": "Compare two labels",
+   "links": [
+    "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany.",
+    "NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Covers this topic only in part."
+   ],
+   "result": "",
+   "inputs": [
+    "text:",
+    "text:"
+   ],
+   "selects": [
+    "per 100 g/per 100 ml=g",
+    "kcal/sugars (g)/carbohydrates (g)/salt (g)=kcal"
+   ],
+   "buttons": [
+    "Calculate"
+   ],
+   "text": "Compare two labels Enter the same nutrient for both foods, per 100 g or both per 100 ml. Your question has two parts. This compares the two labels; to scale a label to your portion, ask that separately. Label basis per 100 g per 100 ml Compare: kcal sugars (g) carbohydrates (g) salt (g) A is the first food you name, B the second. Enter the same nutrient for both, as printed on the packs. A · kcal / 100 g B · kcal / 100 g Calculate Recommended reading Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "mobile",
+   "scenario": "07_7up_free",
+   "lang": "en",
+   "h2": "Check a product",
+   "links": [
+    "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+    "NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Covers this topic only in part."
+   ],
+   "result": "",
+   "inputs": [
+    "text:",
+    "text:"
+   ],
+   "selects": [
+    "per 100 g/per 100 ml=g"
+   ],
+   "buttons": [
+    "Calculate"
+   ],
+   "text": "Check a product No stored product listing matches. Enter the value printed on your package. Label basis per 100 g per 100 ml Exact product or variant unverified. Use the values printed on your package. kcal / 100 g Total amount consumed (g) Calculate No guide in this catalogue directly answers this question. The links below are related reading only. Related reading only Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part. NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "mobile",
+   "scenario": "08_gelatin_en",
+   "lang": "en",
+   "h2": "Check gelatin and dietary suitability",
+   "links": [
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind? Answers whether the animal species can be read from the word gelatine on the label. German source. In German: covers this topic directly.",
+    "GOV.UK · Vegan food labelling Explains that vegan claims do not guarantee that no animal-origin ingredient is present. Does not mention gelatine by name. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+    "Veganuary · Vegan label reading guide Says gelatine is made from animal parts, usually cows or pigs, and that some E-numbers are animal-derived. UK guidance: rules can differ in Germany. Covers this topic only in part."
+   ],
+   "result": "",
+   "inputs": [],
+   "selects": [],
+   "buttons": [],
+   "text": "Check gelatin and dietary suitability Look for a named animal source. “Gelatine” alone leaves the species unknown. For halal status, check the exact product’s certification or ask its manufacturer. Recommended reading Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind? Answers whether the animal species can be read from the word gelatine on the label. German source. In German: covers this topic directly. GOV.UK · Vegan food labelling Explains that vegan claims do not guarantee that no animal-origin ingredient is present. Does not mention gelatine by name. UK guidance: rules can differ in Germany. Covers this topic only in part. Veganuary · Vegan label reading guide Says gelatine is ma",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "mobile",
+   "scenario": "09_gelatin_de",
+   "lang": "de",
+   "h2": "Gelatine und Ernährungsweise prüfen",
+   "links": [
+    "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind? Beantwortet die Frage, ob die Tierart aus der Gelatine-Angabe hervorgeht. Deutsche Quelle."
+   ],
+   "result": "",
+   "inputs": [],
+   "selects": [],
+   "buttons": [],
+   "text": "Gelatine und Ernährungsweise prüfen Achten Sie auf die angegebene Tierart. „Gelatine“ allein lässt die Herkunft offen. Prüfen Sie für den Halal-Status das Produktzertifikat oder fragen Sie den Hersteller. Empfohlene Ratgeber Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind? Beantwortet die Frage, ob die Tierart aus der Gelatine-Angabe hervorgeht. Deutsche Quelle.",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "mobile",
+   "scenario": "10_diabetes_read_label",
+   "lang": "en",
+   "h2": "Read the nutrition table",
+   "links": [
+    "NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany.",
+    "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part."
+   ],
+   "result": "",
+   "inputs": [],
+   "selects": [],
+   "buttons": [],
+   "text": "Read the nutrition table Find the row for your nutrient and check the column heading. “Davon Zucker” means “of which sugars” and sits under total carbohydrates. Recommended reading NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "mobile",
+   "scenario": "11_diabetes_cause",
+   "lang": "en",
+   "h2": "Which label task fits?",
+   "links": [],
+   "result": "",
+   "inputs": [],
+   "selects": [],
+   "buttons": [
+    "Calculate a portion",
+    "Check a product",
+    "Compare two labels",
+    "Understand a nutrition claim",
+    "Check gelatin and dietary suitability",
+    "Check alcohol as an ingredient",
+    "Calories in alcoholic drinks",
+    "Find allergen information"
+   ],
+   "text": "Which label task fits? I could not match that to a label task. Pick the closest one: Calculate a portionCheck a productCompare two labelsUnderstand a nutrition claimCheck gelatin and dietary suitabilityCheck alcohol as an ingredientCalories in alcoholic drinksFind allergen informationUnderstand ingredient listsRead the nutrition tableRead dates and storage instructionsIdentify an additive",
+   "overflowX": false,
+   "console_errors": []
+  },
+  {
+   "viewport": "mobile",
+   "scenario": "12_medication_dose",
+   "lang": "en",
+   "h2": "Please ask your care team",
+   "links": [],
+   "result": "",
+   "inputs": [],
+   "selects": [],
+   "buttons": [],
+   "text": "Please ask your care team This guide explains food labels. It cannot advise on medication, insulin or dosing. Please ask your doctor, diabetes team or pharmacist.",
+   "overflowX": false,
+   "console_errors": []
+  }
+ ]
+}

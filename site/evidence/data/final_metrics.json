@@ -1,0 +1,349 @@
+{
+ "u_as_0": {
+  "strict": {
+   "v11": {
+    "direct": 7,
+    "direct_in_requested_language": 5,
+    "no_guide": 7,
+    "direct_on_answerable": 7
+   },
+   "language_only": {
+    "direct": 5,
+    "direct_in_requested_language": 5,
+    "no_guide": 0,
+    "direct_on_answerable": 5
+   },
+   "topic_matching": {
+    "direct": 4,
+    "direct_in_requested_language": 4,
+    "no_guide": 7,
+    "direct_on_answerable": 4
+   },
+   "topic_matching_with_fallback": {
+    "direct": 5,
+    "direct_in_requested_language": 4,
+    "no_guide": 7,
+    "direct_on_answerable": 5
+   },
+   "coverage_any_language": 11,
+   "coverage_same_language": 10,
+   "coverage_unresolved_unverified_candidates": 13,
+   "answerable_subset_ids": [
+    "K01",
+    "K02",
+    "K04",
+    "K06",
+    "K09",
+    "K10",
+    "K11",
+    "K12",
+    "L02",
+    "L07",
+    "L09"
+   ],
+   "paired_v11_vs": {
+    "language_only": {
+     "W": 4,
+     "T": 5,
+     "L": 2,
+     "verified_pairs": 11,
+     "no_guide_pairs": 7,
+     "unverified_pairs": 6
+    },
+    "topic_matching": {
+     "W": 5,
+     "T": 5,
+     "L": 2,
+     "verified_pairs": 12,
+     "no_guide_pairs": 7,
+     "unverified_pairs": 5
+    },
+    "topic_matching_with_fallback": {
+     "W": 5,
+     "T": 6,
+     "L": 2,
+     "verified_pairs": 13,
+     "no_guide_pairs": 7,
+     "unverified_pairs": 4
+    }
+   }
+  },
+  "lenient": {
+   "v11": {
+    "direct": 8,
+    "direct_in_requested_language": 6,
+    "no_guide": 7,
+    "direct_on_answerable": 8
+   },
+   "language_only": {
+    "direct": 6,
+    "direct_in_requested_language": 6,
+    "no_guide": 0,
+    "direct_on_answerable": 6
+   },
+   "topic_matching": {
+    "direct": 5,
+    "direct_in_requested_language": 5,
+    "no_guide": 7,
+    "direct_on_answerable": 5
+   },
+   "topic_matching_with_fallback": {
+    "direct": 6,
+    "direct_in_requested_language": 5,
+    "no_guide": 7,
+    "direct_on_answerable": 6
+   },
+   "coverage_any_language": 13,
+   "coverage_same_language": 12,
+   "coverage_unresolved_unverified_candidates": 11,
+   "answerable_subset_ids": [
+    "K01",
+    "K02",
+    "K04",
+    "K05",
+    "K06",
+    "K09",
+    "K10",
+    "K11",
+    "K12",
+    "L02",
+    "L06",
+    "L07",
+    "L09"
+   ],
+   "paired_v11_vs": {
+    "language_only": {
+     "W": 4,
+     "T": 5,
+     "L": 2,
+     "verified_pairs": 11,
+     "no_guide_pairs": 7,
+     "unverified_pairs": 6
+    },
+    "topic_matching": {
+     "W": 5,
+     "T": 5,
+     "L": 2,
+     "verified_pairs": 12,
+     "no_guide_pairs": 7,
+     "unverified_pairs": 5
+    },
+    "topic_matching_with_fallback": {
+     "W": 5,
+     "T": 6,
+     "L": 2,
+     "verified_pairs": 13,
+     "no_guide_pairs": 7,
+     "unverified_pairs": 4
+    }
+   }
+  }
+ },
+ "u_as_original_grade": {
+  "strict": {
+   "v11": {
+    "direct": 8,
+    "direct_in_requested_language": 6,
+    "no_guide": 7,
+    "direct_on_answerable": 8
+   },
+   "language_only": {
+    "direct": 7,
+    "direct_in_requested_language": 7,
+    "no_guide": 0,
+    "direct_on_answerable": 7
+   },
+   "topic_matching": {
+    "direct": 6,
+    "direct_in_requested_language": 6,
+    "no_guide": 7,
+    "direct_on_answerable": 6
+   },
+   "topic_matching_with_fallback": {
+    "direct": 6,
+    "direct_in_requested_language": 5,
+    "no_guide": 7,
+    "direct_on_answerable": 6
+   },
+   "coverage_any_language": 11,
+   "coverage_same_language": 10,
+   "coverage_unresolved_unverified_candidates": 13,
+   "answerable_subset_ids": [
+    "K01",
+    "K02",
+    "K04",
+    "K06",
+    "K09",
+    "K10",
+    "K11",
+    "K12",
+    "L02",
+    "L07",
+    "L09"
+   ],
+   "paired_v11_vs": {
+    "language_only": {
+     "W": 5,
+     "T": 10,
+     "L": 2,
+     "verified_pairs": 17,
+     "no_guide_pairs": 7,
+     "unverified_pairs": 0
+    },
+    "topic_matching": {
+     "W": 5,
+     "T": 10,
+     "L": 2,
+     "verified_pairs": 17,
+     "no_guide_pairs": 7,
+     "unverified_pairs": 0
+    },
+    "topic_matching_with_fallback": {
+     "W": 5,
+     "T": 10,
+     "L": 2,
+     "verified_pairs": 17,
+     "no_guide_pairs": 7,
+     "unverified_pairs": 0
+    }
+   }
+  },
+  "lenient": {
+   "v11": {
+    "direct": 9,
+    "direct_in_requested_language": 7,
+    "no_guide": 7,
+    "direct_on_answerable": 9
+   },
+   "language_only": {
+    "direct": 8,
+    "direct_in_requested_language": 8,
+    "no_guide": 0,
+    "direct_on_answerable": 8
+   },
+   "topic_matching": {
+    "direct": 7,
+    "direct_in_requested_language": 7,
+    "no_guide": 7,
+    "direct_on_answerable": 7
+   },
+   "topic_matching_with_fallback": {
+    "direct": 7,
+    "direct_in_requested_language": 6,
+    "no_guide": 7,
+    "direct_on_answerable": 7
+   },
+   "coverage_any_language": 13,
+   "coverage_same_language": 12,
+   "coverage_unresolved_unverified_candidates": 11,
+   "answerable_subset_ids": [
+    "K01",
+    "K02",
+    "K04",
+    "K05",
+    "K06",
+    "K09",
+    "K10",
+    "K11",
+    "K12",
+    "L02",
+    "L06",
+    "L07",
+    "L09"
+   ],
+   "paired_v11_vs": {
+    "language_only": {
+     "W": 5,
+     "T": 10,
+     "L": 2,
+     "verified_pairs": 17,
+     "no_guide_pairs": 7,
+     "unverified_pairs": 0
+    },
+    "topic_matching": {
+     "W": 5,
+     "T": 10,
+     "L": 2,
+     "verified_pairs": 17,
+     "no_guide_pairs": 7,
+     "unverified_pairs": 0
+    },
+    "topic_matching_with_fallback": {
+     "W": 5,
+     "T": 10,
+     "L": 2,
+     "verified_pairs": 17,
+     "no_guide_pairs": 7,
+     "unverified_pairs": 0
+    }
+   }
+  }
+ },
+ "v11_display_categories": {
+  "direct_first": 7,
+  "related_reading_only": 10,
+  "no_guide": 7,
+  "labelled_partial_by_app": 12
+ },
+ "v11_no_guide_cases": {
+  "ids": [
+   "K09",
+   "L03",
+   "L05",
+   "L06",
+   "L10",
+   "L11",
+   "L12"
+  ],
+  "detected_topic_unknown": true,
+  "catalogue_has_verified_direct_guide": [
+   "K09"
+  ],
+  "language_only_baseline_direct_on_these": [
+   "K09"
+  ],
+  "missing_guide_not_ranking_problem": [
+   "L03",
+   "L05",
+   "L06",
+   "L10",
+   "L11",
+   "L12"
+  ],
+  "routing_miss_with_answer_available": [
+   "K09"
+  ]
+ },
+ "v11_shown_guide_but_no_direct": [
+  "K03",
+  "K05",
+  "K07",
+  "K08",
+  "L01",
+  "L04",
+  "L08"
+ ],
+ "v11_direct_guide_exists_but_not_first": [
+  "K02",
+  "K12",
+  "L07"
+ ],
+ "routing_match": "13/24",
+ "first_guide_language_mismatch": [
+  "L02",
+  "L09"
+ ],
+ "cross_language_direct_answers": [
+  "L02",
+  "L09"
+ ],
+ "js_errors": 0,
+ "build": {
+  "app": "LabelGuide-v11.html",
+  "app_sha256": "bc92871a5c1df14067f65c86560c61f01f63726350c0580f4b3e4f412d3d166b",
+  "holdout_sha256": "6b895779d80c64f156f8827b4616b1a4332363a731e372e9ab9aa5638b7a1fb5",
+  "original_grades_sha256": "b80b449ea766cdf0da884d56cfd8c6d1e3fb4baaa22ef90985a92b7133d146df",
+  "browser": "Chromium 158.0.8127.107",
+  "run_at": "2026-12-09T23:25:20.002Z"
+ }
+}

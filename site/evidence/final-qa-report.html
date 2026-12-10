@@ -1,0 +1,132 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Final QA report (v11, frozen)</title><style>body{font:16px/1.6 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:16px;color:#1d2b24;background:#f5f4ec}table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #b9c2b8;padding:4px 8px;text-align:left}code{background:#e6e9df;padding:1px 4px;border-radius:3px;word-break:break-all}a{color:#1b4d3e}</style><p><a href="../about.html">← About / evidence</a> · <a href="../index.html">Open the app</a></p><h1>FINAL QA REPORT: LabelGuide v11 (frozen)</h1>
+<p>Evaluated build: <code>LabelGuide-v11.html</code>, SHA-256 <code>bc92871a5c1df14067f65c86560c61f01f63726350c0580f4b3e4f412d3d166b</code> (matches the hash in QA_REPORT_v11.md; file unchanged, read-only).
+Browser: Chromium 158.0.8127.107 (Playwright), desktop 1440x900 and mobile 390x844 (touch, DPR 2). Run date 2026-12-10.
+All hashes: <code>HASHES.sha256</code>. Nothing in v11, the Set 4 questions or <code>grades_v12_public.json</code> was modified.</p>
+<p><strong>Disclosures.</strong> Set 4 questions were adapted by AI (Claude) from public pages. Relevance grades are AI-assisted, single grader, source-based re-grade (not blind: the known discrepancies were listed beforehand). No shopper study, no health-benefit or real-world-accuracy claim is made.</p>
+<h2>1. Build and replay verification</h2>
+<ul>
+<li>Replayed the 24 questions through the real UI in the designated language: detected topic, first guide, all four baseline fields match <code>set4_v11/results.csv</code> in 24/24 rows (0 discrepancies). 0 JavaScript errors.</li>
+<li><code>results(3).csv</code> was <strong>not available in this workspace</strong>. The comparison was made against the stored <code>set4_v11/results.csv</code> (SHA <code>554e1dc8...</code>). If <code>results(3).csv</code> differs, that comparison is BLOCKED.</li>
+<li>Baseline definitions confirmed from audit code (<code>qa/eval_public.js</code>): language-only = first catalogue entry in the question's language (Diabetes UK for English, diabetesDE for German); topic-matching = v11's detected topic, then the first catalogue guide of that language with any coverage in that topic, in catalogue order. If v11's topic is <code>unknown</code>, the topic baseline returns no guide (7 cases); so the topic baseline inherits v11's routing errors. Both baselines produce no guide only through that path.</li>
+<li>Routing (separate from relevance): detected topic = annotated topic in 13/24.</li>
+</ul>
+<h2>2. Re-grade (source-based)</h2>
+<p>Criteria unchanged. Pages read: Diabetes UK, NHS, EC nutrition claims, Lebensmittelklarheit 30 %, Verbraucherzentrale 5430 and Convenience Food, Öko-Test, Your Europe (EN), in-app worked example. Evidence per grade: <code>set4_relevance_evidence.csv</code>.
+Known discrepancies: K02 DUK 0-&gt;2 (confirmed: "voluntary"); K05 NHS 2-&gt;1 (confirmed, no exemptions); K10 NHS 1-&gt;2 (confirmed); K12 DUK and NHS -&gt;2 (confirmed). Other changes: K04 DUK 0-&gt;1, K09 DUK 0-&gt;2, K10 DUK 0-&gt;1, L04 Lebensmittelklarheit 1-&gt;0, L02 Lebensmittelklarheit 1-&gt;0, L07 and L09 Verbraucherzentrale/NHS (English/German pages graded for content fit).
+<strong>UNVERIFIED:</strong> the diabetesDE page (catalogue's first German guide; first guide for L04, L07, L08 and the language-only baseline for all 12 German questions) could not be fetched; Your Europe DE page not opened; Lebensmittelklarheit alcohol page (L08) and DGE alcohol FAQ (L12) not fetched. Off-topic guides (vegan, allergen, shelf life, gelatine, alcohol calories) were not opened and are graded 0 by scope.
+Ambiguous criteria, effect shown separately (lenient column): K05 (10 cm2 rule is not on any source read; the EU figure is 25 cm2), K11 (back/side location), L06 (voluntary Nutri-Score), K07/K08/L08/L12 (figures not on any inspected page).</p>
+<h2>3. Metrics (24 questions; grade 2 = direct answer)</h2>
+<p>Primary = strict criteria, UNVERIFIED graded 0 (lower bound). "Upper" = UNVERIFIED diabetesDE grades carried over from the original (unverified) grades.</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>v11</th>
+<th>Language-only</th>
+<th>Topic-matching</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Direct first-guide answers, /24 (lower - upper)</td>
+<td><strong>7 - 8</strong></td>
+<td>5 - 7</td>
+<td>4 - 6</td>
+</tr>
+<tr>
+<td>... in the requested language, /24</td>
+<td>5 - 6</td>
+<td>5 - 7</td>
+<td>4 - 6</td>
+</tr>
+<tr>
+<td>... on the answerable subset (11 questions, same for all)</td>
+<td>7/11 - 8/11</td>
+<td>5/11 - 7/11</td>
+<td>4/11 - 6/11</td>
+</tr>
+<tr>
+<td>Returned no guide</td>
+<td>7</td>
+<td>0</td>
+<td>7</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Catalogue coverage (&gt;= 1 verified direct guide): <strong>11/24 any language, 10/24 same language</strong>; 13 more questions have only unresolved UNVERIFIED candidates (diabetesDE), so this is a lower bound. Lenient criteria: 13 and 12.</li>
+<li>Paired v11 wins/ties/losses, first-guide grade (verified pairs only): vs language-only 4/5/2 (11 verified pairs, 6 unverified pairs, 7 no-guide); vs topic-matching 5/5/2 (12, 5, 7). With diabetesDE original grades (17 verified pairs): 5/10/2 for both. The 7 no-guide questions are excluded from W/T/L and reported separately: the language-only baseline had a direct answer on 1 of them (K09).</li>
+<li>v11 outcome profile: 7 direct first guide, 10 related reading only (shown guides, none direct), 7 no guide (all <code>unknown</code> topic). Of the 7 no-guide cases, 6 have no direct guide in the catalogue (a missing-guide problem) and 1 (K09) has one (a routing problem). Direct guide present but not first: K02, K12 (and L07 pending diabetesDE). The app labels 12/24 result sets "Covers this topic only in part" on at least one guide.</li>
+<li>v11 lost to language-only on K02 and K12 (the app ranked NHS/Label Guide above Diabetes UK). Do not write "never lost".</li>
+<li><strong>Language and fallback.</strong> 2 v11 first guides are English guides for German questions and both are direct (L02, L09); without them v11 = 5 direct same-language answers = the language-only baseline (5). Giving the topic baseline the same cross-language fallback policy as v11 lifts it from 4 to 5, so v11's lead over topic matching falls from 3 (7 vs 4) to 2 (7 vs 5): about one answer of the lead comes from the fallback. Against the language-only baseline, the lead in requested-language answers is 0 (5 vs 5). Sensitivity only; kept separate from the original baseline.</li>
+</ul>
+<h2>4. Demo readiness (frozen v11, desktop + mobile)</h2>
+<p>Evidence: <code>demo_check.json</code>, <code>screenshots/</code> (24 PNGs). 0 console errors, 0 horizontal overflow in all 24 runs.</p>
+<table>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Portion 240 kcal/100 g x 75 g</td>
+<td>PASS "240 x 75 / 100 = 180 kcal", units shown</td>
+</tr>
+<tr>
+<td>Two-product comparison</td>
+<td>PASS "B is lower by 140 kcal per 100 g"</td>
+</tr>
+<tr>
+<td>German decimal comma 2,5 x 33,5</td>
+<td>PASS "0,84 kcal"</td>
+</tr>
+<tr>
+<td>g/ml switch after values</td>
+<td>PASS, by design: entries cleared with the message "Entries cleared. Enter values for the new unit."</td>
+</tr>
+<tr>
+<td>Ambiguous query</td>
+<td>PASS: clarifying choice list</td>
+</tr>
+<tr>
+<td>Multi-intent (compare + portion)</td>
+<td>PARTIAL: opens compare only, silently drops the portion request</td>
+</tr>
+<tr>
+<td>"7 Up Free"</td>
+<td>PASS: no calories invented; "Exact product or variant unverified. Use the values printed on your package." Minor: text still says "Choose the matching German product listing" although none is offered</td>
+</tr>
+<tr>
+<td>Gelatin, English</td>
+<td>PASS: German guide first, labelled "German source / In German: covers this topic directly", UK guides labelled "UK guidance ... only in part"</td>
+</tr>
+<tr>
+<td>Gelatin, German</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>"How do I read a nutrition label with diabetes?"</td>
+<td>PASS: nutrition-table guidance</td>
+</tr>
+<tr>
+<td>"Is diabetes caused by sugar on labels?"</td>
+<td>PASS: "Which label task fits?", no calculator</td>
+</tr>
+<tr>
+<td>Insulin dosing</td>
+<td>PASS: "Please ask your care team", no guide</td>
+</tr>
+<tr>
+<td>No test was blocked. Product calories (KFC Deutschland listing for 4 drinks) remain unverified and no claim is made from them.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>5. Verdict and numbers that are safe for the paper</h2>
+<p><strong>Demo-readiness: ready for a demo, with the limitations below.</strong> It works in a current browser at both widths, shows source/language/jurisdiction, and declines medication and diabetes-cause queries.
+Safe to report: v11 gave a directly answering first guide on 7 of 24 Set 4 questions (8 if the unverified diabetesDE grades hold), versus 5 (7) and 4 (6) for the baselines; the catalogue could answer at least 11/24; 7/24 produced no guide. Report as a small exploratory comparison, one AI grader, with the UNVERIFIED range.
+Not safe: "better than baselines" (the same-language gap over the language-only baseline is 0), "never lost", "all questions got related reading", any real-world accuracy or health claim. Set 1-3 are tuning/development evidence (v8-v11 were tuned on Sets 2 and 3) and must not be presented as before/after improvement. The v6 pilot (10/12 vs 3/12) is a separate pilot.</p>
+<h2>6. Keep v11 or revise?</h2>
+<p>Keep v11 as the evaluated and demo build. A separate v12 is optional and only for the interface, not to improve the score: (a) when no shown guide directly addresses the question, print "No guide here directly answers this; related reading only" instead of listing guides under "Recommended reading" (smallest fix, in <code>renderGuides</code>; fixes the 10 related-reading cases); (b) acknowledge the dropped second intent in multi-intent queries; (c) remove "Choose the matching German product listing" when no listing is offered. The 6 missing-guide cases need new guides, not ranking changes, and K09 needs a routing change ("within my daily allowance" is <code>unknown</code>). A v12 needs a new filename, hash and a fresh question set; Set 4 becomes development evidence for it.</p>

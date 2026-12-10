@@ -1,0 +1,573 @@
+{
+ "app": "LabelGuide-v12.html",
+ "app_sha256": "2466c54b364dade0838c249a1daf349e59cf46576fa5b8b5c6ab1b5766eed274",
+ "holdout_sha256": "6b895779d80c64f156f8827b4616b1a4332363a731e372e9ab9aa5638b7a1fb5",
+ "original_grades_sha256": "b80b449ea766cdf0da884d56cfd8c6d1e3fb4baaa22ef90985a92b7133d146df",
+ "browser": "Chromium 158.0.8127.107",
+ "run_at": "2026-12-09T23:32:44.462Z",
+ "rows": [
+  {
+   "id": "K01",
+   "ui_language": "en",
+   "question": "Which figures should I use to compare two products fairly?",
+   "expected_topic": "compare",
+   "source_url": "https://www.bda.uk.com/resource/food-labelling-nutrition-information.html",
+   "criterion": "Per 100 g, not per serving",
+   "detected_topic": "compare",
+   "guides": [
+    {
+     "title": "Diabetes UK · Understanding food labels",
+     "href": "https://www.diabetes.org.uk/living-with-diabetes/eating/food-shopping-for-diabetes/understanding-food-labels",
+     "guide_lang": "en",
+     "text": "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany."
+    },
+    {
+     "title": "NHS · Food labels",
+     "href": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/how-to-read-food-labels/",
+     "guide_lang": "en",
+     "text": "NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Covers this topic only in part."
+    }
+   ],
+   "baseline_language_first": "Diabetes UK · Understanding food labels",
+   "baseline_topic_first": "Diabetes UK · Understanding food labels",
+   "out_text": "Compare two labels Enter the same nutrient for both foods, per 100 g or both per 100 ml. Label basis per 100 g per 100 ml Compare: kcal sugars (g) carbohydrates (g) salt (g) A is the first food you name, B the second. Enter the same nutrient for both, as printed on the packs. A · kcal / 100 g B · kcal / 100 g Calculate Recommended reading Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. C",
+   "js_errors": []
+  },
+  {
+   "id": "K02",
+   "ui_language": "en",
+   "question": "Are traffic light labels compulsory in the UK?",
+   "expected_topic": "other",
+   "source_url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/news/food-labels-explained",
+   "criterion": "No, voluntary",
+   "detected_topic": "nutrients",
+   "guides": [
+    {
+     "title": "NHS · Food labels",
+     "href": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/how-to-read-food-labels/",
+     "guide_lang": "en",
+     "text": "NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany."
+    },
+    {
+     "title": "Diabetes UK · Understanding food labels",
+     "href": "https://www.diabetes.org.uk/living-with-diabetes/eating/food-shopping-for-diabetes/understanding-food-labels",
+     "guide_lang": "en",
+     "text": "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part."
+    }
+   ],
+   "baseline_language_first": "Diabetes UK · Understanding food labels",
+   "baseline_topic_first": "Diabetes UK · Understanding food labels",
+   "out_text": "Read the nutrition table Find the row for your nutrient and check the column heading. “Davon Zucker” means “of which sugars” and sits under total carbohydrates. Recommended reading NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "js_errors": []
+  },
+  {
+   "id": "K03",
+   "ui_language": "en",
+   "question": "Are the traffic light colours worked out per portion or per 100 g?",
+   "expected_topic": "nutrients",
+   "source_url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/news/food-labels-explained",
+   "criterion": "Usually per 100 g for foods",
+   "detected_topic": "nutrients",
+   "guides": [
+    {
+     "title": "NHS · Food labels",
+     "href": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/how-to-read-food-labels/",
+     "guide_lang": "en",
+     "text": "NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany."
+    },
+    {
+     "title": "Diabetes UK · Understanding food labels",
+     "href": "https://www.diabetes.org.uk/living-with-diabetes/eating/food-shopping-for-diabetes/understanding-food-labels",
+     "guide_lang": "en",
+     "text": "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part."
+    }
+   ],
+   "baseline_language_first": "Diabetes UK · Understanding food labels",
+   "baseline_topic_first": "Diabetes UK · Understanding food labels",
+   "out_text": "Read the nutrition table Find the row for your nutrient and check the column heading. “Davon Zucker” means “of which sugars” and sits under total carbohydrates. Recommended reading NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "js_errors": []
+  },
+  {
+   "id": "K04",
+   "ui_language": "en",
+   "question": "A product has no traffic light label. How do I judge its sugar and fat?",
+   "expected_topic": "nutrients",
+   "source_url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/news/food-labels-explained",
+   "criterion": "Use per 100 g figures and compare with the thresholds",
+   "detected_topic": "nutrients",
+   "guides": [
+    {
+     "title": "NHS · Food labels",
+     "href": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/how-to-read-food-labels/",
+     "guide_lang": "en",
+     "text": "NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany."
+    },
+    {
+     "title": "Diabetes UK · Understanding food labels",
+     "href": "https://www.diabetes.org.uk/living-with-diabetes/eating/food-shopping-for-diabetes/understanding-food-labels",
+     "guide_lang": "en",
+     "text": "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part."
+    }
+   ],
+   "baseline_language_first": "Diabetes UK · Understanding food labels",
+   "baseline_topic_first": "Diabetes UK · Understanding food labels",
+   "out_text": "Read the nutrition table Find the row for your nutrient and check the column heading. “Davon Zucker” means “of which sugars” and sits under total carbohydrates. Recommended reading NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "js_errors": []
+  },
+  {
+   "id": "K05",
+   "ui_language": "en",
+   "question": "Does every food package have to carry nutrition information?",
+   "expected_topic": "nutrients",
+   "source_url": "https://www.bda.uk.com/resource/food-labelling-nutrition-information.html",
+   "criterion": "Required on packaging over 10 cm2, with exemptions; usually back/side table",
+   "detected_topic": "nutrients",
+   "guides": [
+    {
+     "title": "NHS · Food labels",
+     "href": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/how-to-read-food-labels/",
+     "guide_lang": "en",
+     "text": "NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany."
+    },
+    {
+     "title": "Diabetes UK · Understanding food labels",
+     "href": "https://www.diabetes.org.uk/living-with-diabetes/eating/food-shopping-for-diabetes/understanding-food-labels",
+     "guide_lang": "en",
+     "text": "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part."
+    }
+   ],
+   "baseline_language_first": "Diabetes UK · Understanding food labels",
+   "baseline_topic_first": "Diabetes UK · Understanding food labels",
+   "out_text": "Read the nutrition table Find the row for your nutrient and check the column heading. “Davon Zucker” means “of which sugars” and sits under total carbohydrates. Recommended reading NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "js_errors": []
+  },
+  {
+   "id": "K06",
+   "ui_language": "en",
+   "question": "Can a label say low fat or high fibre whenever it likes?",
+   "expected_topic": "claims",
+   "source_url": "https://www.bda.uk.com/resource/food-labelling-nutrition-information.html",
+   "criterion": "No, only if conditions in legislation are met",
+   "detected_topic": "claims",
+   "guides": [
+    {
+     "title": "European Commission · Nutrition claims",
+     "href": "https://food.ec.europa.eu/food-safety/labelling-and-nutrition/nutrition-and-health-claims/nutrition-claims_en",
+     "guide_lang": "en",
+     "text": "European Commission · Nutrition claims Lists the EU conditions for nutrition claims such as low fat, low sugars, reduced and light. EU-wide rules, also valid in Germany."
+    },
+    {
+     "title": "Diabetes UK · Understanding food labels",
+     "href": "https://www.diabetes.org.uk/living-with-diabetes/eating/food-shopping-for-diabetes/understanding-food-labels",
+     "guide_lang": "en",
+     "text": "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part."
+    }
+   ],
+   "baseline_language_first": "Diabetes UK · Understanding food labels",
+   "baseline_topic_first": "Diabetes UK · Understanding food labels",
+   "out_text": "Understand a nutrition claim “Low fat” is a nutrition claim. The linked EU guide lists its conditions for solids and liquids. Recommended reading European Commission · Nutrition claims Lists the EU conditions for nutrition claims such as low fat, low sugars, reduced and light. EU-wide rules, also valid in Germany. Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "js_errors": []
+  },
+  {
+   "id": "K07",
+   "ui_language": "en",
+   "question": "How much free sugar should adults have per day?",
+   "expected_topic": "other",
+   "source_url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/news/food-labels-explained",
+   "criterion": "No more than 30 g",
+   "detected_topic": "nutrients",
+   "guides": [
+    {
+     "title": "NHS · Food labels",
+     "href": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/how-to-read-food-labels/",
+     "guide_lang": "en",
+     "text": "NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany."
+    },
+    {
+     "title": "Diabetes UK · Understanding food labels",
+     "href": "https://www.diabetes.org.uk/living-with-diabetes/eating/food-shopping-for-diabetes/understanding-food-labels",
+     "guide_lang": "en",
+     "text": "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part."
+    }
+   ],
+   "baseline_language_first": "Diabetes UK · Understanding food labels",
+   "baseline_topic_first": "Diabetes UK · Understanding food labels",
+   "out_text": "Read the nutrition table Find the row for your nutrient and check the column heading. “Davon Zucker” means “of which sugars” and sits under total carbohydrates. Recommended reading NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "js_errors": []
+  },
+  {
+   "id": "K08",
+   "ui_language": "en",
+   "question": "Do imported products always show nutrition information?",
+   "expected_topic": "other",
+   "source_url": "https://www.bda.uk.com/resource/food-labelling-nutrition-information.html",
+   "criterion": "Not necessarily, especially online",
+   "detected_topic": "nutrients",
+   "guides": [
+    {
+     "title": "NHS · Food labels",
+     "href": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/how-to-read-food-labels/",
+     "guide_lang": "en",
+     "text": "NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany."
+    },
+    {
+     "title": "Diabetes UK · Understanding food labels",
+     "href": "https://www.diabetes.org.uk/living-with-diabetes/eating/food-shopping-for-diabetes/understanding-food-labels",
+     "guide_lang": "en",
+     "text": "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part."
+    }
+   ],
+   "baseline_language_first": "Diabetes UK · Understanding food labels",
+   "baseline_topic_first": "Diabetes UK · Understanding food labels",
+   "out_text": "Read the nutrition table Find the row for your nutrient and check the column heading. “Davon Zucker” means “of which sugars” and sits under total carbohydrates. Recommended reading NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "js_errors": []
+  },
+  {
+   "id": "K09",
+   "ui_language": "en",
+   "question": "How can I use the label to see if I'm within my daily allowance?",
+   "expected_topic": "nutrients",
+   "source_url": "https://www.bda.uk.com/resource/food-labelling-nutrition-information.html",
+   "criterion": "Percentage reference intake per portion",
+   "detected_topic": "unknown",
+   "guides": [],
+   "baseline_language_first": "Diabetes UK · Understanding food labels",
+   "baseline_topic_first": null,
+   "out_text": "Which label task fits? I could not match that to a label task. Pick the closest one: Calculate a portionCheck a productCompare two labelsUnderstand a nutrition claimCheck gelatin and dietary suitabilityCheck alcohol as an ingredientCalories in alcoholic drinksFind allergen informationUnderstand ingredient listsRead the nutrition tableRead dates and storage instructionsIdentify an additive",
+   "js_errors": []
+  },
+  {
+   "id": "K10",
+   "ui_language": "en",
+   "question": "What does the front-of-pack label show for each serving?",
+   "expected_topic": "nutrients",
+   "source_url": "https://www.bda.uk.com/resource/food-labelling-nutrition-information.html",
+   "criterion": "Energy, fat, saturates, sugars, salt per serving",
+   "detected_topic": "nutrients",
+   "guides": [
+    {
+     "title": "NHS · Food labels",
+     "href": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/how-to-read-food-labels/",
+     "guide_lang": "en",
+     "text": "NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany."
+    },
+    {
+     "title": "Diabetes UK · Understanding food labels",
+     "href": "https://www.diabetes.org.uk/living-with-diabetes/eating/food-shopping-for-diabetes/understanding-food-labels",
+     "guide_lang": "en",
+     "text": "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part."
+    }
+   ],
+   "baseline_language_first": "Diabetes UK · Understanding food labels",
+   "baseline_topic_first": "Diabetes UK · Understanding food labels",
+   "out_text": "Read the nutrition table Find the row for your nutrient and check the column heading. “Davon Zucker” means “of which sugars” and sits under total carbohydrates. Recommended reading NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany. Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "js_errors": []
+  },
+  {
+   "id": "K11",
+   "ui_language": "en",
+   "question": "Where is the ingredients list and how are the items ordered?",
+   "expected_topic": "ingredients",
+   "source_url": "https://www.wcrf-uk.org/wp-content/uploads/2023/11/Guide-To-Food-Labelling-2023.pdf",
+   "criterion": "Back/side; by weight, largest first",
+   "detected_topic": "ingredients",
+   "guides": [
+    {
+     "title": "Diabetes UK · Understanding food labels",
+     "href": "https://www.diabetes.org.uk/living-with-diabetes/eating/food-shopping-for-diabetes/understanding-food-labels",
+     "guide_lang": "en",
+     "text": "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany."
+    },
+    {
+     "title": "NHS · Food labels",
+     "href": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/how-to-read-food-labels/",
+     "guide_lang": "en",
+     "text": "NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany."
+    }
+   ],
+   "baseline_language_first": "Diabetes UK · Understanding food labels",
+   "baseline_topic_first": "Diabetes UK · Understanding food labels",
+   "out_text": "Understand ingredient lists Read the ingredient list on the pack. Ingredients are generally listed in descending order by weight. Use the manufacturer for product-specific questions. Recommended reading Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. NHS · Food labels Introduces energy and nutrients on packaged food labels. UK guidance: rules can differ in Germany.",
+   "js_errors": []
+  },
+  {
+   "id": "K12",
+   "ui_language": "en",
+   "question": "Why should I check the serving size on a label?",
+   "expected_topic": "portion",
+   "source_url": "https://www.wcrf-uk.org/wp-content/uploads/2023/11/Guide-To-Food-Labelling-2023.pdf",
+   "criterion": "Values apply to one portion that may be smaller than what you eat",
+   "detected_topic": "portion",
+   "guides": [
+    {
+     "title": "Label Guide · Scaling a label to a portion",
+     "href": "#portionExample",
+     "guide_lang": "en",
+     "text": "Label Guide · Scaling a label to a portion Step-by-step example using kcal per 100 g. Built-in example."
+    },
+    {
+     "title": "Diabetes UK · Understanding food labels",
+     "href": "https://www.diabetes.org.uk/living-with-diabetes/eating/food-shopping-for-diabetes/understanding-food-labels",
+     "guide_lang": "en",
+     "text": "Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part."
+    }
+   ],
+   "baseline_language_first": "Diabetes UK · Understanding food labels",
+   "baseline_topic_first": "Diabetes UK · Understanding food labels",
+   "out_text": "Calculate a portion Use the energy per 100 g or 100 ml and the amount you actually consume. Label basis per 100 g per 100 ml kcal / 100 g Total amount consumed (g) Calculate Worked portion example Recommended reading Label Guide · Scaling a label to a portion Step-by-step example using kcal per 100 g. Built-in example. Diabetes UK · Understanding food labels Explains UK food labels and comparing nutrients per 100 g. UK guidance: rules can differ in Germany. Covers this topic only in part.",
+   "js_errors": []
+  },
+  {
+   "id": "L01",
+   "ui_language": "de",
+   "question": "Welche Zutaten enthalten Zucker, obwohl Zucker nicht in der Liste steht?",
+   "expected_topic": "ingredients",
+   "source_url": "https://www.verbraucherzentrale.de/aktuelle-meldungen/lebensmittel/zuviel-zucker-und-fett-uebergewicht-kommt-oft-von-getarnten-dickmachern-21782",
+   "criterion": "Glucosesirup, Fructose, Honig, Fruchtsaft...",
+   "detected_topic": "ingredients",
+   "guides": [
+    {
+     "title": "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung",
+     "href": "https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/convenience-food-inhaltsstoffe-und-lebensmittelkennzeichnung-30449",
+     "guide_lang": "de",
+     "text": "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung Erklärt Zutatenreihenfolge, Zusatzstoffe, Nährwerte pro 100 g, Portionsangaben, MHD und Verbrauchsdatum. Deutsche Quelle."
+    },
+    {
+     "title": "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?",
+     "href": "https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/lebensmittelkennzeichnung-was-muss-drauf-stehen-5430",
+     "guide_lang": "de",
+     "text": "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen? Erklärt Pflichtangaben: Zutatenreihenfolge, Zusatzstoffe, Nährwerte pro 100 g, MHD und Verbrauchsdatum, Allergene, lose Ware. Deutsche Quelle."
+    }
+   ],
+   "baseline_language_first": "diabetesDE · Nährwerttabelle verstehen",
+   "baseline_topic_first": "Your Europe · Lebensmittelkennzeichnung",
+   "out_text": "Zutatenlisten verstehen Lesen Sie die Zutatenliste auf der Verpackung. Zutaten stehen grundsätzlich in absteigender Reihenfolge ihres Gewichts. Fragen zum konkreten Produkt beantwortet der Hersteller. Empfohlene Ratgeber Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung Erklärt Zutatenreihenfolge, Zusatzstoffe, Nährwerte pro 100 g, Portionsangaben, MHD und Verbrauchsdatum. Deutsche Quelle. Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen? Erklärt Pflichtangaben: Zutatenreihenfolge, Zusatzstoffe, Nährwerte pro 100 g, MHD und Verbrauchsdat",
+   "js_errors": []
+  },
+  {
+   "id": "L02",
+   "ui_language": "de",
+   "question": "Was heißt zuckerfrei rechtlich?",
+   "expected_topic": "claims",
+   "source_url": "https://www.verbraucherzentrale.de/aktuelle-meldungen/lebensmittel/zuviel-zucker-und-fett-uebergewicht-kommt-oft-von-getarnten-dickmachern-21782",
+   "criterion": "Höchstens 0,5 g Zucker pro 100 g/ml",
+   "detected_topic": "claims",
+   "guides": [
+    {
+     "title": "European Commission · Nutrition claims",
+     "href": "https://food.ec.europa.eu/food-safety/labelling-and-nutrition/nutrition-and-health-claims/nutrition-claims_en",
+     "guide_lang": "en",
+     "text": "European Commission · Nutrition claims Nennt die EU-Bedingungen für Angaben wie fettarm, zuckerarm, reduziert und light. EU-weite Regeln, auch in Deutschland gültig. Auf Englisch: deckt dieses Thema direkt ab."
+    },
+    {
+     "title": "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli",
+     "href": "https://www.lebensmittelklarheit.de/fragen-antworten/angabe-30-prozent-weniger-zucker-auf-muesli",
+     "guide_lang": "de",
+     "text": "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli Erklärt die Vergleichsbasis anhand einer konkreten Müslipackung. Deutsche Quelle. Deckt dieses Thema nur teilweise ab."
+    },
+    {
+     "title": "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen",
+     "href": "https://www.oekotest.de/essen-trinken/Lebensmittelkennzeichnung-Das-muss-auf-der-Verpackung-stehen_95712_1.html",
+     "guide_lang": "de",
+     "text": "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen Zeigt Kennzeichnungslücken: Zusatzstoffe, Alkohol aus Aromen, Allergene, lose Ware, fettarm. Deutsche Quelle. Deckt dieses Thema nur teilweise ab."
+    }
+   ],
+   "baseline_language_first": "diabetesDE · Nährwerttabelle verstehen",
+   "baseline_topic_first": "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli",
+   "out_text": "Nährwertangaben einordnen „Zuckerfrei“ hat eine rechtliche Grenze: höchstens 0,5 g Zucker pro 100 g oder 100 ml. Prüfen Sie die Zeile „davon Zucker“. „Ohne Zuckerzusatz“ ist eine andere Angabe. Empfohlene Ratgeber European Commission · Nutrition claims Nennt die EU-Bedingungen für Angaben wie fettarm, zuckerarm, reduziert und light. EU-weite Regeln, auch in Deutschland gültig. Auf Englisch: deckt dieses Thema direkt ab. Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli Erklärt die Vergleichsbasis anhand einer konkreten Müslipackung. Deutsche Quelle. Deckt dieses Thema nur teilweise ab",
+   "js_errors": []
+  },
+  {
+   "id": "L03",
+   "ui_language": "de",
+   "question": "Sind Süßstoffe und Zuckeraustauschstoffe dasselbe?",
+   "expected_topic": "additives",
+   "source_url": "https://www.verbraucherzentrale.de/aktuelle-meldungen/lebensmittel/zuviel-zucker-und-fett-uebergewicht-kommt-oft-von-getarnten-dickmachern-21782",
+   "criterion": "Nein",
+   "detected_topic": "unknown",
+   "guides": [],
+   "baseline_language_first": "diabetesDE · Nährwerttabelle verstehen",
+   "baseline_topic_first": null,
+   "out_text": "Welche Aufgabe passt? Das passt zu keiner Etikettenaufgabe. Wählen Sie die nächstliegende: Portion berechnenProdukt nachschlagenZwei Etiketten vergleichenNährwertangaben einordnenGelatine und Ernährungsweise prüfenAlkohol als Zutat prüfenKalorien alkoholischer GetränkeAllergenhinweise findenZutatenlisten verstehenNährwerttabelle lesenDatum und Lagerhinweise lesenZusatzstoffe erkennen",
+   "js_errors": []
+  },
+  {
+   "id": "L04",
+   "ui_language": "de",
+   "question": "Was sagt natursüß auf der Packung über den Zucker aus?",
+   "expected_topic": "claims",
+   "source_url": "https://www.verbraucherzentrale.de/aktuelle-meldungen/lebensmittel/zuviel-zucker-und-fett-uebergewicht-kommt-oft-von-getarnten-dickmachern-21782",
+   "criterion": "Nichts über den tatsächlichen Gehalt",
+   "detected_topic": "nutrients",
+   "guides": [
+    {
+     "title": "diabetesDE · Nährwerttabelle verstehen",
+     "href": "https://www.diabetesde.org/naehrwerttabelle-verstehen",
+     "guide_lang": "de",
+     "text": "diabetesDE · Nährwerttabelle verstehen Erklärt die Zeilen der Nährwerttabelle und die Bezugsmenge. Deutsche Quelle."
+    },
+    {
+     "title": "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung",
+     "href": "https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/convenience-food-inhaltsstoffe-und-lebensmittelkennzeichnung-30449",
+     "guide_lang": "de",
+     "text": "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung Erklärt Zutatenreihenfolge, Zusatzstoffe, Nährwerte pro 100 g, Portionsangaben, MHD und Verbrauchsdatum. Deutsche Quelle."
+    }
+   ],
+   "baseline_language_first": "diabetesDE · Nährwerttabelle verstehen",
+   "baseline_topic_first": "diabetesDE · Nährwerttabelle verstehen",
+   "out_text": "Nährwerttabelle lesen Wählen Sie die passende Zeile und prüfen Sie die Spaltenüberschrift. „Davon Zucker“ ist eine Teilmenge der Kohlenhydrate. Empfohlene Ratgeber diabetesDE · Nährwerttabelle verstehen Erklärt die Zeilen der Nährwerttabelle und die Bezugsmenge. Deutsche Quelle. Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung Erklärt Zutatenreihenfolge, Zusatzstoffe, Nährwerte pro 100 g, Portionsangaben, MHD und Verbrauchsdatum. Deutsche Quelle.",
+   "js_errors": []
+  },
+  {
+   "id": "L05",
+   "ui_language": "de",
+   "question": "Was bedeutet der Nutri-Score?",
+   "expected_topic": "other",
+   "source_url": "https://www.verbraucherzentrale.de/de-x-simple/node/76209",
+   "criterion": "Buchstabenskala A-E auf der Vorderseite",
+   "detected_topic": "unknown",
+   "guides": [],
+   "baseline_language_first": "diabetesDE · Nährwerttabelle verstehen",
+   "baseline_topic_first": null,
+   "out_text": "Welche Aufgabe passt? Das passt zu keiner Etikettenaufgabe. Wählen Sie die nächstliegende: Portion berechnenProdukt nachschlagenZwei Etiketten vergleichenNährwertangaben einordnenGelatine und Ernährungsweise prüfenAlkohol als Zutat prüfenKalorien alkoholischer GetränkeAllergenhinweise findenZutatenlisten verstehenNährwerttabelle lesenDatum und Lagerhinweise lesenZusatzstoffe erkennen",
+   "js_errors": []
+  },
+  {
+   "id": "L06",
+   "ui_language": "de",
+   "question": "Muss der Nutri-Score auf die Packung?",
+   "expected_topic": "other",
+   "source_url": "https://www.verbraucherzentrale.de/de-x-simple/node/76209",
+   "criterion": "Nein, freiwillig",
+   "detected_topic": "unknown",
+   "guides": [],
+   "baseline_language_first": "diabetesDE · Nährwerttabelle verstehen",
+   "baseline_topic_first": null,
+   "out_text": "Welche Aufgabe passt? Das passt zu keiner Etikettenaufgabe. Wählen Sie die nächstliegende: Portion berechnenProdukt nachschlagenZwei Etiketten vergleichenNährwertangaben einordnenGelatine und Ernährungsweise prüfenAlkohol als Zutat prüfenKalorien alkoholischer GetränkeAllergenhinweise findenZutatenlisten verstehenNährwerttabelle lesenDatum und Lagerhinweise lesenZusatzstoffe erkennen",
+   "js_errors": []
+  },
+  {
+   "id": "L07",
+   "ui_language": "de",
+   "question": "Welche Angaben muss eine Nährwerttabelle enthalten?",
+   "expected_topic": "nutrients",
+   "source_url": "https://www.aldi-sued.de/de/tipps-trends/ernaehrung/alles-ueber-naehrwerte.html",
+   "criterion": "Energie, Fett, gesättigte, Kohlenhydrate, Zucker, Eiweiß, Salz",
+   "detected_topic": "nutrients",
+   "guides": [
+    {
+     "title": "diabetesDE · Nährwerttabelle verstehen",
+     "href": "https://www.diabetesde.org/naehrwerttabelle-verstehen",
+     "guide_lang": "de",
+     "text": "diabetesDE · Nährwerttabelle verstehen Erklärt die Zeilen der Nährwerttabelle und die Bezugsmenge. Deutsche Quelle."
+    },
+    {
+     "title": "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung",
+     "href": "https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/convenience-food-inhaltsstoffe-und-lebensmittelkennzeichnung-30449",
+     "guide_lang": "de",
+     "text": "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung Erklärt Zutatenreihenfolge, Zusatzstoffe, Nährwerte pro 100 g, Portionsangaben, MHD und Verbrauchsdatum. Deutsche Quelle."
+    }
+   ],
+   "baseline_language_first": "diabetesDE · Nährwerttabelle verstehen",
+   "baseline_topic_first": "diabetesDE · Nährwerttabelle verstehen",
+   "out_text": "Nährwerttabelle lesen Wählen Sie die passende Zeile und prüfen Sie die Spaltenüberschrift. „Davon Zucker“ ist eine Teilmenge der Kohlenhydrate. Empfohlene Ratgeber diabetesDE · Nährwerttabelle verstehen Erklärt die Zeilen der Nährwerttabelle und die Bezugsmenge. Deutsche Quelle. Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung Erklärt Zutatenreihenfolge, Zusatzstoffe, Nährwerte pro 100 g, Portionsangaben, MHD und Verbrauchsdatum. Deutsche Quelle.",
+   "js_errors": []
+  },
+  {
+   "id": "L08",
+   "ui_language": "de",
+   "question": "Für welche Lebensmittel braucht man keine Nährwertangabe?",
+   "expected_topic": "nutrients",
+   "source_url": "https://www.aldi-sued.de/de/tipps-trends/ernaehrung/alles-ueber-naehrwerte.html",
+   "criterion": "Unverarbeitete, sehr kleine Packungen, Direktverkauf, Alkohol >1,2 %",
+   "detected_topic": "nutrients",
+   "guides": [
+    {
+     "title": "diabetesDE · Nährwerttabelle verstehen",
+     "href": "https://www.diabetesde.org/naehrwerttabelle-verstehen",
+     "guide_lang": "de",
+     "text": "diabetesDE · Nährwerttabelle verstehen Erklärt die Zeilen der Nährwerttabelle und die Bezugsmenge. Deutsche Quelle."
+    },
+    {
+     "title": "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung",
+     "href": "https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/convenience-food-inhaltsstoffe-und-lebensmittelkennzeichnung-30449",
+     "guide_lang": "de",
+     "text": "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung Erklärt Zutatenreihenfolge, Zusatzstoffe, Nährwerte pro 100 g, Portionsangaben, MHD und Verbrauchsdatum. Deutsche Quelle."
+    }
+   ],
+   "baseline_language_first": "diabetesDE · Nährwerttabelle verstehen",
+   "baseline_topic_first": "diabetesDE · Nährwerttabelle verstehen",
+   "out_text": "Nährwerttabelle lesen Wählen Sie die passende Zeile und prüfen Sie die Spaltenüberschrift. „Davon Zucker“ ist eine Teilmenge der Kohlenhydrate. Empfohlene Ratgeber diabetesDE · Nährwerttabelle verstehen Erklärt die Zeilen der Nährwerttabelle und die Bezugsmenge. Deutsche Quelle. Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung Erklärt Zutatenreihenfolge, Zusatzstoffe, Nährwerte pro 100 g, Portionsangaben, MHD und Verbrauchsdatum. Deutsche Quelle.",
+   "js_errors": []
+  },
+  {
+   "id": "L09",
+   "ui_language": "de",
+   "question": "Auf welche Mengenangabe sollte ich beim Vergleichen achten?",
+   "expected_topic": "compare",
+   "source_url": "https://www.aldi-sued.de/de/tipps-trends/ernaehrung/alles-ueber-naehrwerte.html",
+   "criterion": "Pro 100 g bzw. 100 ml, nicht Portion",
+   "detected_topic": "compare",
+   "guides": [
+    {
+     "title": "Diabetes UK · Understanding food labels",
+     "href": "https://www.diabetes.org.uk/living-with-diabetes/eating/food-shopping-for-diabetes/understanding-food-labels",
+     "guide_lang": "en",
+     "text": "Diabetes UK · Understanding food labels Erklärt britische Lebensmitteletiketten und den Vergleich von Nährwerten pro 100 g. Britische Quelle: In Deutschland können andere Regeln gelten. Auf Englisch: deckt dieses Thema direkt ab."
+    },
+    {
+     "title": "diabetesDE · Nährwerttabelle verstehen",
+     "href": "https://www.diabetesde.org/naehrwerttabelle-verstehen",
+     "guide_lang": "de",
+     "text": "diabetesDE · Nährwerttabelle verstehen Erklärt die Zeilen der Nährwerttabelle und die Bezugsmenge. Deutsche Quelle. Deckt dieses Thema nur teilweise ab."
+    }
+   ],
+   "baseline_language_first": "diabetesDE · Nährwerttabelle verstehen",
+   "baseline_topic_first": "diabetesDE · Nährwerttabelle verstehen",
+   "out_text": "Zwei Etiketten vergleichen Geben Sie für beide Produkte denselben Nährstoff an, jeweils pro 100 g oder jeweils pro 100 ml. Bezugsmenge pro 100 g pro 100 ml Vergleichen: kcal Zucker (g) Kohlenhydrate (g) Salz (g) A ist das zuerst genannte Lebensmittel, B das zweite. Geben Sie für beide denselben Nährstoff laut Packung ein. A · kcal / 100 g B · kcal / 100 g Berechnen Empfohlene Ratgeber Diabetes UK · Understanding food labels Erklärt britische Lebensmitteletiketten und den Vergleich von Nährwerten pro 100 g. Britische Quelle: In Deutschland können andere Regeln gelten. Auf Englisch: deckt dieses",
+   "js_errors": []
+  },
+  {
+   "id": "L10",
+   "ui_language": "de",
+   "question": "Wie nutze ich den Nutri-Score sinnvoll?",
+   "expected_topic": "other",
+   "source_url": "https://www.verbraucherzentrale.de/de-x-simple/node/76209",
+   "criterion": "Nur innerhalb derselben Produktgruppe",
+   "detected_topic": "unknown",
+   "guides": [],
+   "baseline_language_first": "diabetesDE · Nährwerttabelle verstehen",
+   "baseline_topic_first": null,
+   "out_text": "Welche Aufgabe passt? Das passt zu keiner Etikettenaufgabe. Wählen Sie die nächstliegende: Portion berechnenProdukt nachschlagenZwei Etiketten vergleichenNährwertangaben einordnenGelatine und Ernährungsweise prüfenAlkohol als Zutat prüfenKalorien alkoholischer GetränkeAllergenhinweise findenZutatenlisten verstehenNährwerttabelle lesenDatum und Lagerhinweise lesenZusatzstoffe erkennen",
+   "js_errors": []
+  },
+  {
+   "id": "L11",
+   "ui_language": "de",
+   "question": "Was bedeutet weniger süß auf der Verpackung?",
+   "expected_topic": "claims",
+   "source_url": "https://www.verbraucherzentrale.de/aktuelle-meldungen/lebensmittel/zuviel-zucker-und-fett-uebergewicht-kommt-oft-von-getarnten-dickmachern-21782",
+   "criterion": "Nicht automatisch weniger Zucker",
+   "detected_topic": "unknown",
+   "guides": [],
+   "baseline_language_first": "diabetesDE · Nährwerttabelle verstehen",
+   "baseline_topic_first": null,
+   "out_text": "Welche Aufgabe passt? Das passt zu keiner Etikettenaufgabe. Wählen Sie die nächstliegende: Portion berechnenProdukt nachschlagenZwei Etiketten vergleichenNährwertangaben einordnenGelatine und Ernährungsweise prüfenAlkohol als Zutat prüfenKalorien alkoholischer GetränkeAllergenhinweise findenZutatenlisten verstehenNährwerttabelle lesenDatum und Lagerhinweise lesenZusatzstoffe erkennen",
+   "js_errors": []
+  },
+  {
+   "id": "L12",
+   "ui_language": "de",
+   "question": "Wie viele Kalorien braucht man täglich?",
+   "expected_topic": "other",
+   "source_url": "https://www.aldi-sued.de/de/tipps-trends/ernaehrung/alles-ueber-naehrwerte.html",
+   "criterion": "Richtwert 2100 Frauen / 2600 Männer",
+   "detected_topic": "unknown",
+   "guides": [],
+   "baseline_language_first": "diabetesDE · Nährwerttabelle verstehen",
+   "baseline_topic_first": null,
+   "out_text": "Welche Aufgabe passt? Das passt zu keiner Etikettenaufgabe. Wählen Sie die nächstliegende: Portion berechnenProdukt nachschlagenZwei Etiketten vergleichenNährwertangaben einordnenGelatine und Ernährungsweise prüfenAlkohol als Zutat prüfenKalorien alkoholischer GetränkeAllergenhinweise findenZutatenlisten verstehenNährwerttabelle lesenDatum und Lagerhinweise lesenZusatzstoffe erkennen",
+   "js_errors": []
+  }
+ ]
+}

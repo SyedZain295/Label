@@ -1,0 +1,259 @@
+[
+ {
+  "title": "Diabetes UK · Understanding food labels",
+  "lang": "en",
+  "jurisdiction": "UK",
+  "business": false,
+  "coverage": {
+   "compare": 2,
+   "claims": 1,
+   "ingredients": 2,
+   "nutrients": 1,
+   "portion": 1,
+   "product": 1
+  },
+  "url": "https://www.diabetes.org.uk/living-with-diabetes/eating/food-shopping-for-diabetes/understanding-food-labels"
+ },
+ {
+  "title": "diabetesDE · Nährwerttabelle verstehen",
+  "lang": "de",
+  "jurisdiction": "DE",
+  "business": false,
+  "coverage": {
+   "nutrients": 2,
+   "portion": 1,
+   "product": 1,
+   "compare": 1
+  },
+  "url": "https://www.diabetesde.org/naehrwerttabelle-verstehen"
+ },
+ {
+  "title": "NHS · Food labels",
+  "lang": "en",
+  "jurisdiction": "UK",
+  "business": false,
+  "coverage": {
+   "nutrients": 2,
+   "ingredients": 2,
+   "allergens": 1,
+   "portion": 1,
+   "product": 1,
+   "compare": 1
+  },
+  "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/how-to-read-food-labels/"
+ },
+ {
+  "title": "European Commission · Nutrition claims",
+  "lang": "en",
+  "jurisdiction": "EU",
+  "business": false,
+  "coverage": {
+   "claims": 2
+  },
+  "url": "https://food.ec.europa.eu/food-safety/labelling-and-nutrition/nutrition-and-health-claims/nutrition-claims_en"
+ },
+ {
+  "title": "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli",
+  "lang": "de",
+  "jurisdiction": "DE",
+  "business": false,
+  "coverage": {
+   "claims": 2
+  },
+  "url": "https://www.lebensmittelklarheit.de/fragen-antworten/angabe-30-prozent-weniger-zucker-auf-muesli"
+ },
+ {
+  "title": "NHS · Calories in alcohol",
+  "lang": "en",
+  "jurisdiction": "UK",
+  "business": false,
+  "coverage": {
+   "drink": 2
+  },
+  "url": "https://www.nhs.uk/live-well/alcohol-advice/calories-in-alcohol/"
+ },
+ {
+  "title": "DGE · FAQ Alkohol",
+  "lang": "de",
+  "jurisdiction": "DE",
+  "business": false,
+  "coverage": {
+   "drink": 1
+  },
+  "url": "https://www.dge.de/gesunde-ernaehrung/faq/alkohol/"
+ },
+ {
+  "title": "Lebensmittelklarheit · Gelatine vom Schwein oder vom Rind?",
+  "lang": "de",
+  "jurisdiction": "DE",
+  "business": false,
+  "coverage": {
+   "gelatin": 2
+  },
+  "url": "https://www.lebensmittelklarheit.de/fragen-antworten/gelatine-vom-schwein-oder-vom-rind"
+ },
+ {
+  "title": "Lebensmittelklarheit · Alkohol in Lebensmitteln",
+  "lang": "de",
+  "jurisdiction": "DE",
+  "business": false,
+  "coverage": {
+   "alcohol": 2
+  },
+  "url": "https://www.lebensmittelklarheit.de/informationen/alkohol-lebensmitteln-nicht-immer-leicht-zu-erkennen"
+ },
+ {
+  "title": "Your Europe · Food labelling",
+  "lang": "en",
+  "jurisdiction": "EU",
+  "business": true,
+  "coverage": {
+   "allergens": 2,
+   "ingredients": 1,
+   "dates": 1,
+   "additives": 1
+  },
+  "url": "https://europa.eu/youreurope/business/product-rules-compliance/food/labelling-rules/index_en.htm"
+ },
+ {
+  "title": "Your Europe · Lebensmittelkennzeichnung",
+  "lang": "de",
+  "jurisdiction": "EU",
+  "business": true,
+  "coverage": {
+   "allergens": 2,
+   "ingredients": 1,
+   "dates": 1,
+   "additives": 1
+  },
+  "url": "https://europa.eu/youreurope/business/product-rules-compliance/food/labelling-rules/index_de.htm"
+ },
+ {
+  "title": "Label Guide · Scaling a label to a portion",
+  "lang": "en",
+  "jurisdiction": "INT",
+  "business": false,
+  "coverage": {
+   "portion": 2,
+   "product": 1,
+   "drink": 1
+  },
+  "url": "#portionExample"
+ },
+ {
+  "title": "Label Guide · Von 100 g zur Portion",
+  "lang": "de",
+  "jurisdiction": "INT",
+  "business": false,
+  "coverage": {
+   "portion": 2,
+   "product": 1,
+   "drink": 1
+  },
+  "url": "#portionExample"
+ },
+ {
+  "title": "GOV.UK · Vegan food labelling",
+  "lang": "en",
+  "jurisdiction": "UK",
+  "business": false,
+  "coverage": {
+   "gelatin": 1
+  },
+  "url": "https://www.gov.uk/understanding-food-labelling/vegan-food-labelling"
+ },
+ {
+  "title": "Bromley Trading Standards · Labelling of food that contains alcohol",
+  "lang": "en",
+  "jurisdiction": "UK",
+  "business": true,
+  "coverage": {
+   "alcohol": 1
+  },
+  "url": "https://www.bromley.gov.uk/leaflet/335569/3/733/d"
+ },
+ {
+  "title": "Veganuary · Vegan label reading guide",
+  "lang": "en",
+  "jurisdiction": "UK",
+  "business": false,
+  "coverage": {
+   "gelatin": 1,
+   "additives": 1
+  },
+  "url": "https://veganuary.com/vegan-label-reading-guide/"
+ },
+ {
+  "title": "Vegetarian Society · How to skip food labels",
+  "lang": "en",
+  "jurisdiction": "UK",
+  "business": false,
+  "coverage": {
+   "gelatin": 1,
+   "ingredients": 1
+  },
+  "url": "https://vegsoc.org/trademarks/how-to-skip-food-labels/"
+ },
+ {
+  "title": "FSAI · Shelf life: best before and use by dates",
+  "lang": "en",
+  "jurisdiction": "IE",
+  "business": false,
+  "coverage": {
+   "dates": 2
+  },
+  "url": "https://www.fsai.ie/Consumer-Advice/Food-Labelling/Shelf-life-Best-before-and-Use-by-Dates"
+ },
+ {
+  "title": "GOV.UK · Allergen labelling",
+  "lang": "en",
+  "jurisdiction": "UK",
+  "business": false,
+  "coverage": {
+   "allergens": 2
+  },
+  "url": "https://www.gov.uk/understanding-food-labelling/allergen-labelling"
+ },
+ {
+  "title": "Öko-Test · Lebensmittelkennzeichnung: Das muss auf der Verpackung stehen",
+  "lang": "de",
+  "jurisdiction": "DE",
+  "business": false,
+  "coverage": {
+   "additives": 2,
+   "alcohol": 2,
+   "allergens": 1,
+   "claims": 2,
+   "ingredients": 1
+  },
+  "url": "https://www.oekotest.de/essen-trinken/Lebensmittelkennzeichnung-Das-muss-auf-der-Verpackung-stehen_95712_1.html"
+ },
+ {
+  "title": "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung",
+  "lang": "de",
+  "jurisdiction": "DE",
+  "business": false,
+  "coverage": {
+   "ingredients": 2,
+   "additives": 2,
+   "nutrients": 2,
+   "portion": 1,
+   "dates": 2
+  },
+  "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/convenience-food-inhaltsstoffe-und-lebensmittelkennzeichnung-30449"
+ },
+ {
+  "title": "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?",
+  "lang": "de",
+  "jurisdiction": "DE",
+  "business": false,
+  "coverage": {
+   "ingredients": 2,
+   "additives": 2,
+   "nutrients": 2,
+   "dates": 2,
+   "allergens": 2
+  },
+  "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/lebensmittelkennzeichnung-was-muss-drauf-stehen-5430"
+ }
+]

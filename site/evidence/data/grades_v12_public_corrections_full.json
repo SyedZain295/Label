@@ -1,0 +1,60 @@
+{
+ "note": "Full re-audit of every non-zero set-4 grade against the source pages (fetched 2026-12-09/10). Original grades file untouched. Not verifiable: diabetesDE page (fetch blocked) – its grades are left as originally assigned and flagged UNVERIFIED.",
+ "changes": {
+  "K02": {
+   "Diabetes UK · Understanding food labels": 2
+  },
+  "K04": {
+   "Diabetes UK · Understanding food labels": 1
+  },
+  "K05": {
+   "NHS · Food labels": 1,
+   "Diabetes UK · Understanding food labels": 1
+  },
+  "K09": {
+   "Diabetes UK · Understanding food labels": 2
+  },
+  "K10": {
+   "NHS · Food labels": 2,
+   "Diabetes UK · Understanding food labels": 1
+  },
+  "K12": {
+   "NHS · Food labels": 2,
+   "Diabetes UK · Understanding food labels": 2
+  },
+  "L04": {
+   "Lebensmittelklarheit · 30 Prozent weniger Zucker auf Müsli": 0
+  },
+  "L05": {
+   "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": 1
+  },
+  "L06": {
+   "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": 1
+  },
+  "L07": {
+   "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": 2
+  },
+  "L09": {
+   "Verbraucherzentrale · Lebensmittel-Kennzeichnung: Was muss drauf stehen?": 2,
+   "Verbraucherzentrale · Convenience Food: Inhaltsstoffe und Lebensmittelkennzeichnung": 2
+  }
+ },
+ "evidence": {
+  "K02": "DUK: front-of-pack traffic lights \"voluntary and only an addition to the back of pack labelling, which is mandatory\". NHS page does not say voluntary.",
+  "K04": "DUK: back of pack per 100 g so people can compare products; no thresholds -> partial.",
+  "K05": "Criterion asks for requirement plus exemptions. NHS: all pre-packed foods carry a label, no exemptions mentioned -> 1. DUK: back-of-pack compulsory, \"not everything you buy will have nutritional information\", no formal exemptions -> 1.",
+  "K08": "DUK: \"Not everything you buy will have nutritional information\" -> partial.",
+  "K09": "DUK: Reference intake percentages are given per portion -> direct. NHS: reference intakes mentioned without percentages -> partial.",
+  "K10": "NHS: front-of-pack labels give energy in a serving or portion and grams of fat, saturates, sugars, salt -> direct. DUK: only RI percentages per portion -> partial.",
+  "K12": "NHS: \"the manufacturer's idea of a portion may be different from yours\". DUK: \"A manufacturer's definition of a portion or serving size may be different from yours\" -> both direct."
+ },
+ "unverified": [
+  "diabetesDE · Nährwerttabelle verstehen (all questions)",
+  "Your Europe pages (only K05 checked)",
+  "Label Guide internal guides (own content)"
+ ],
+ "borderline": {
+  "K11": "NHS/Diabetes UK/VZ say order by weight/quantity but give no clear back-or-side location; kept at 2.",
+  "L06": "VZ 5430 only says companies show Nutri-Score voluntarily; graded 1."
+ }
+}

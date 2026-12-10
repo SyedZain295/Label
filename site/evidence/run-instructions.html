@@ -1,0 +1,10 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Run instructions</title><style>body{font:16px/1.6 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:16px;color:#1d2b24;background:#f5f4ec}table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #b9c2b8;padding:4px 8px;text-align:left}code{background:#e6e9df;padding:1px 4px;border-radius:3px;word-break:break-all}a{color:#1b4d3e}</style><p><a href="../about.html">← About / evidence</a> · <a href="../index.html">Open the app</a></p><h1>Run instructions (final audit)</h1>
+<p>Requires Node 22, playwright-core 1.63 with Chromium (qa/node/node_modules), Python 3.
+From /home/claude:
+1. <code>sha256sum LabelGuide-v11.html</code>  -&gt; must be bc92871a5c1df14067f65c86560c61f01f63726350c0580f4b3e4f412d3d166b
+2. <code>node qa/final/replay_set4.js</code>   -&gt; replay_set4.json (24 questions through the real UI)
+3. <code>node qa/final/dump_catalogue.js</code> -&gt; catalogue_v11.json
+4. <code>python3 qa/final/analyze_final.py</code> -&gt; set4_regraded_results.csv, set4_relevance_evidence.csv, final_metrics.json (grades in regrade_data.py)
+5. <code>node qa/final/demo_check.js</code> -&gt; demo_check.json and screenshots/
+6. <code>sha256sum -c qa/final/HASHES.sha256</code> (run in /home/claude/qa/final with paths as listed) to check frozen inputs.
+Paths inside the scripts are absolute (/home/claude); change them if you move the repo.</p>

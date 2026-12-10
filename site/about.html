@@ -1,0 +1,18 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Label Guide: about and evidence</title><style>body{font:16px/1.6 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:16px;color:#1d2b24;background:#f5f4ec}table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #b9c2b8;padding:4px 8px;text-align:left}code{background:#e6e9df;padding:1px 4px;border-radius:3px;word-break:break-all}a{color:#1b4d3e}</style>
+<h1>Label Guide: about and evidence</h1>
+<p><a href="index.html"><strong>Open the app →</strong></a></p>
+<p>Label Guide is an educational prototype for English- and German-speaking shoppers who read packaged-food labels in Germany. Adults with type 2 diabetes are the motivating use case. It identifies the label task, ranks guides from public sources and offers simple calculators. <strong>Educational prototype, not medical advice.</strong> It declines medication-dosing questions.</p>
+<h2>What was tested</h2>
+<ul><li>Evaluated build: <a href="evidence/builds/LabelGuide-v11.html">v11</a>, SHA-256 <code>bc92871a5c1df14067f65c86560c61f01f63726350c0580f4b3e4f412d3d166b</code>.</li>
+<li>Live app (this site's index.html): v12, SHA-256 <code>2466c54b364dade0838c249a1daf349e59cf46576fa5b8b5c6ab1b5766eed274</code>. It is v11 plus three interface text changes; rankings are identical on all 24 test questions (<a href="evidence/v12-changes.html">details</a>).</li>
+<li>Set 4: 24 questions adapted by AI from public pages, graded by an AI-assisted single grader against fixed criteria. No shopper study; no health-benefit or real-world-accuracy claim.</li></ul>
+<h2>Headline result (24 questions, first guide directly answers)</h2>
+<table><tr><th></th><th>v11</th><th>Language-only baseline</th><th>Topic-matching baseline</th></tr>
+<tr><td>Verified lower bound</td><td>7</td><td>5</td><td>4</td></tr><tr><td>Upper bound (unverified diabetesDE grades carried over)</td><td>8</td><td>7</td><td>6</td></tr></table>
+<p>In the requested language v11 ties the language-only baseline (5 vs 5). The catalogue can answer at least 11 of 24 questions; 7 produced no guide. A small exploratory comparison, not evidence of superiority. Some source pages could not be read and are marked UNVERIFIED.</p>
+<h2>Evidence</h2>
+<ul><li><a href="evidence/final-qa-report.html">Final QA report</a> · <a href="evidence/run-instructions.html">Run instructions</a></li>
+<li>Data: <a href="evidence/data/set4_regraded_results.csv">per-question results</a> · <a href="evidence/data/set4_relevance_evidence.csv">source-level grades and evidence</a> · <a href="evidence/data/final_metrics.json">metrics</a> · <a href="evidence/data/holdout_v12_public.json">frozen questions</a> · <a href="evidence/data/grades_v12_public.json">original grades</a> · <a href="evidence/data/grades_v12_public_corrections_full.json">corrections</a> · <a href="evidence/data/HASHES.sha256">hashes</a></li>
+<li>Scripts: <a href="evidence/scripts/analyze_final.py">analyze_final.py</a>, <a href="evidence/scripts/replay_set4.js">replay_set4.js</a>, <a href="evidence/scripts/demo_check.js">demo_check.js</a>, <a href="evidence/scripts/regrade_data.py">regrade_data.py</a></li>
+<li>Screenshots (desktop 1440×900, mobile 390×844, Chromium 158): <a href="evidence/screenshots-v12/">v12</a> · <a href="evidence/screenshots-v11/">v11</a> (folders; file names are viewport_scenario.png)</li></ul>
+<h2>Known limits</h2><p>The catalogue covers about half of the test questions; guides from UK and Irish sources are labelled by jurisdiction but untested with shoppers; four drink calorie values come from an unverified listing; grading was done by one AI grader.</p>
